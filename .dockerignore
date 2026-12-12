@@ -1,0 +1,26 @@
+# Keep secrets, local state, and large folders out of the image
+.env
+.env.*
+.git
+.claude
+venv
+.venv
+*.db
+*.sqlite
+*.log
+**/__pycache__
+**/*.pyc
+.pytest_cache
+.coverage
+htmlcov
+models
+src/*.egg-info
+tests
+docs
+data/onet/*
+!data/onet/README.md
+data/benchmark
+aws
+awscliv2.zip
+var
+data/mdes

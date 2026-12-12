@@ -1,0 +1,73 @@
+[build-system]
+requires = ["setuptools>=65.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jobconnect"
+version = "0.1.0"
+description = "AI-assisted job recommendation system for Mississippi Works/MDES"
+authors = [
+    {name = "Niraj Gupta", email = "niraj@example.com"},
+    {name = "Hailey Holsonback", email = "hailey@example.com"}
+]
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.104.0",
+    "uvicorn[standard]>=0.24.0",
+    "pydantic>=2.4.0",
+    "pydantic-settings>=2.0.0",
+    "python-multipart>=0.0.6",
+    "pymupdf>=1.23.0",
+    "python-docx>=1.1.0",
+    "numpy>=1.24.0",
+    "sqlalchemy>=2.0.0",
+    # Google sign-in and JobConnect session tokens (accounts)
+    "google-auth>=2.30.0",
+    "requests>=2.31.0",
+    "pyjwt>=2.8.0",
+]
+
+[project.optional-dependencies]
+# Local embedding model (includes torch, about 2 GB); the AWS image uses Bedrock instead
+local = [
+    "sentence-transformers>=2.2.0",
+    "scikit-learn>=1.3.0",
+]
+dev = [
+    "jobconnect[local,aws]",
+    "httpx>=0.25.0",
+    "pytest>=7.4.0",
+    "pytest-asyncio>=0.21.0",
+    "pytest-cov>=4.1.0",
+    "black>=23.10.0",
+    "ruff>=0.1.0",
+    "mypy>=1.6.0",
+]
+aws = [
+    "boto3>=1.28.0",
+    "botocore>=1.31.0",
+    # PostgreSQL (RDS) for the shared account database: DATABASE_URL=postgresql+psycopg://...
+    "psycopg[binary]>=3.2",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+asyncio_mode = "auto"
+addopts = "-v --cov=jobconnect --cov-report=term-missing"
+
+[tool.black]
+line-length = 100
+target-version = ["py311"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+select = ["E", "F", "I", "N", "W"]
+
+[tool.mypy]
+python_version = "3.11"
+warn_return_any = true
+warn_unused_configs = true
+disallow_untyped_defs = false
