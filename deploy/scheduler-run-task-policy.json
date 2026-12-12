@@ -1,0 +1,30 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "RunTheRefreshTask",
+      "Effect": "Allow",
+      "Action": "ecs:RunTask",
+      "Resource": [
+        "arn:aws:ecs:us-east-1:ACCOUNT_ID:task-definition/jobconnect-mdes-refresh",
+        "arn:aws:ecs:us-east-1:ACCOUNT_ID:task-definition/jobconnect-mdes-refresh:*"
+      ]
+    },
+    {
+      "Sid": "TagTheTaskItStarts",
+      "Effect": "Allow",
+      "Action": "ecs:TagResource",
+      "Resource": "arn:aws:ecs:us-east-1:ACCOUNT_ID:task/default/*",
+      "Condition": {"StringEquals": {"ecs:CreateAction": "RunTask"}}
+    },
+    {
+      "Sid": "PassItsRoles",
+      "Effect": "Allow",
+      "Action": "iam:PassRole",
+      "Resource": [
+        "arn:aws:iam::ACCOUNT_ID:role/ecsTaskExecutionRole",
+        "arn:aws:iam::ACCOUNT_ID:role/jobconnect-task-role"
+      ]
+    }
+  ]
+}

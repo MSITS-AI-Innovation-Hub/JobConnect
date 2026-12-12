@@ -1,0 +1,38 @@
+{
+  "family": "jobconnect-mdes-refresh",
+  "requiresCompatibilities": ["FARGATE"],
+  "networkMode": "awsvpc",
+  "cpu": "512",
+  "memory": "1024",
+  "executionRoleArn": "arn:aws:iam::ACCOUNT_ID:role/ecsTaskExecutionRole",
+  "taskRoleArn": "arn:aws:iam::ACCOUNT_ID:role/jobconnect-task-role",
+  "containerDefinitions": [
+    {
+      "name": "refresh",
+      "image": "IMAGE_URI",
+      "essential": true,
+      "command": ["python", "scripts/refresh_mdes.py"],
+      "environment": [
+        {"name": "AWS_REGION", "value": "us-east-1"},
+        {"name": "BEDROCK_REGION", "value": "us-east-1"},
+        {"name": "JOB_SOURCE", "value": "mdes"},
+        {"name": "MDES_STORE_PATH", "value": "var/mdes/collected.jsonl"},
+        {"name": "MDES_STORE_S3_URI",
+         "value": "s3://jobconnect-resumes-ACCOUNT_ID/job-data/mdes/collected.jsonl"}
+      ],
+      "secrets": [
+        {"name": "DATABASE_URL",
+         "valueFrom": "arn:aws:ssm:us-east-1:ACCOUNT_ID:parameter/jobconnect/database-url"}
+      ],
+      "logConfiguration": {
+        "logDriver": "awslogs",
+        "options": {
+          "awslogs-group": "/aws/ecs/jobconnect-mdes-refresh",
+          "awslogs-region": "us-east-1",
+          "awslogs-stream-prefix": "refresh"
+        }
+      }
+    }
+  ],
+  "tags": [{"key": "Project", "value": "jobconnect"}]
+}

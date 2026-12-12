@@ -1,0 +1,18 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "MdesJobFile",
+      "Effect": "Allow",
+      "Action": ["s3:GetObject", "s3:PutObject"],
+      "Resource": "arn:aws:s3:::DATA_BUCKET/job-data/mdes/*"
+    },
+    {
+      "Sid": "SeeWhetherTheJobFileExists",
+      "Effect": "Allow",
+      "Action": "s3:ListBucket",
+      "Resource": "arn:aws:s3:::DATA_BUCKET",
+      "Condition": {"StringLike": {"s3:prefix": "job-data/mdes/*"}}
+    }
+  ]
+}
