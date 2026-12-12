@@ -1,0 +1,30 @@
+Morgan Lee
+(555) 010-2345  |  morgan.lee@example.com  |  github.com/example-morgan
+EDUCATION
+Example State University
+Oxford, MS
+B.S. in Computer Science; Minor in Mathematics; GPA: 3.8/4.0
+Expected May 2027
+Relevant Coursework: Data Structures, Databases, Machine Learning, Operating Systems
+EXPERIENCE
+Gulf Coast Example Labs
+Biloxi, MS
+Data Science Intern
+Jun 2025 - Aug 2025
+● Built forecasting models in Python and pandas for synthetic sensor readings; compared
+gradient-boosted trees against linear baselines.
+● Wrote unit tests with pytest and documented the pipeline for the team.
+Example Wireless Group | Example State University
+Oxford, MS
+Undergraduate Research Assistant
+Sep 2024 - May 2025
+● Trained PyTorch classifiers on simulated radio signals and tracked experiments with Git.
+● Presented results at a campus research symposium.
+PROJECTS
+Campus Shuttle Tracker
+Python, FastAPI, PostgreSQL
+● Built a FastAPI service that stores synthetic shuttle positions in PostgreSQL.
+SKILLS
+Programming: Python, SQL, JavaScript
+ML & Data: PyTorch, scikit-learn, pandas, NumPy
+Tools: Linux, Git, Docker, FastAPI

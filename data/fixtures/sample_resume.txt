@@ -1,0 +1,47 @@
+JANE DOE
+Email: jane.doe@email.com | Phone: (555) 123-4567
+Location: Jackson, Mississippi
+
+SUMMARY
+Results-driven data analyst with 3 years of experience in business intelligence and data visualization.
+Skilled in Python, SQL, and Tableau with a strong background in statistical analysis and reporting.
+
+EDUCATION
+Bachelor of Science in Computer Science
+Mississippi State University, Starkville, MS
+Graduated: May 2020
+GPA: 3.7/4.0
+
+WORK EXPERIENCE
+
+Data Analyst
+ABC Corporation, Jackson, MS
+June 2021 - Present
+- Analyze business data using Python and SQL to identify trends and insights
+- Create interactive dashboards in Tableau for executive reporting
+- Collaborate with cross-functional teams to improve data quality
+- Reduced reporting time by 40% through process automation
+
+Data Intern
+XYZ Tech Solutions, Jackson, MS
+May 2020 - May 2021
+- Assisted in data collection and cleaning using Python pandas
+- Performed statistical analysis on customer behavior data
+- Created visualizations and reports for management review
+
+TECHNICAL SKILLS
+- Programming: Python, SQL, R
+- Data Tools: Pandas, NumPy, Scikit-learn, Matplotlib
+- Visualization: Tableau, Power BI, Excel
+- Databases: PostgreSQL, MySQL, SQLite
+- Other: Git, Jupyter, VS Code
+
+CERTIFICATIONS
+- Google Data Analytics Professional Certificate (2021)
+- Tableau Desktop Specialist (2022)
+
+PROJECTS
+Customer Segmentation Analysis
+- Applied K-means clustering to segment customer base
+- Identified key characteristics of high-value customers
+- Presented findings to marketing team leading to targeted campaigns
