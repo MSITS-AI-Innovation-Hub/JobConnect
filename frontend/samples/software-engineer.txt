@@ -1,0 +1,50 @@
+JOHN SMITH
+john.smith@example.com | (555) 987-6543
+Tupelo, Mississippi
+
+PROFESSIONAL SUMMARY
+Software Engineer with 4 years of experience building scalable web applications.
+Proficient in Python, JavaScript, and cloud technologies. Strong problem-solving skills
+and passion for writing clean, maintainable code.
+
+EDUCATION
+Bachelor of Science in Software Engineering
+University of Mississippi, Oxford, MS
+Graduated: May 2019
+
+PROFESSIONAL EXPERIENCE
+
+Software Engineer
+Tech Solutions Inc, Memphis, TN
+July 2021 - Present
+- Develop and maintain full-stack web applications using Python (Flask/Django) and React
+- Design RESTful APIs and integrate with third-party services
+- Implement CI/CD pipelines using GitHub Actions and AWS
+- Mentor junior developers and conduct code reviews
+- Technologies: Python, JavaScript, React, PostgreSQL, Docker, AWS
+
+Junior Software Developer
+Digital Innovations Co, Tupelo, MS
+June 2019 - June 2021
+- Built web features using Python and JavaScript
+- Collaborated with UX team to implement responsive designs
+- Fixed bugs and wrote unit tests
+- Participated in Agile development process
+
+TECHNICAL SKILLS
+Languages: Python, JavaScript, TypeScript, Java, SQL
+Frontend: React, HTML, CSS, Redux
+Backend: Django, Flask, FastAPI, Node.js
+Databases: PostgreSQL, MySQL, MongoDB
+Cloud & Tools: AWS (EC2, S3, Lambda), Docker, Git, Linux
+Testing: pytest, Jest, Selenium
+
+PROJECTS
+E-commerce Platform (Personal)
+- Built full-stack e-commerce site with Django and React
+- Integrated Stripe for payment processing
+- Deployed on AWS with automated backups
+
+Open Source Contributions
+- Regular contributor to Python open-source projects
+- Submitted bug fixes and feature improvements

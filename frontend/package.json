@@ -1,0 +1,10 @@
+{
+  "name": "jobconnect-frontend",
+  "private": true,
+  "description": "JobConnect web pages: plain HTML, CSS, and JavaScript with no build step",
+  "type": "module",
+  "scripts": {
+    "start": "python3 -m http.server 5173 --bind 127.0.0.1",
+    "test": "node --test tests/"
+  }
+}

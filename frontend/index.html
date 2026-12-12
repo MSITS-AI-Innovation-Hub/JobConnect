@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JobConnect - Find jobs that fit your resume</title>
+  <meta name="description" content="Upload your resume and see open jobs in Mississippi that match your skills, with a plain explanation for each one.">
+  <!-- Scripts only from this site and Google sign-in; API calls only to the JobConnect API.
+       Inline styles are allowed because Google's sign-in button sets its own. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://accounts.google.com/gsi/client; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://accounts.google.com/gsi/style; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' http://localhost:8000 http://127.0.0.1:8000 https://YOUR-API-ADDRESS https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/; base-uri 'none'; form-action 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap">
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="config.js"></script>
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <div class="topbar" role="note">
+    <div class="container">JobConnect recommends matches but does not guarantee you will be hired.</div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#/">
+        <img class="brand-logo" src="logo.svg" alt="" width="48" height="48">
+        <span class="brand-text">
+          <span class="brand-name">JobConnect</span>
+          <span class="brand-tag">Find jobs that fit your resume</span>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="#/">Find jobs</a>
+        <a id="nav-saved" href="#/saved" hidden>My jobs</a>
+        <a id="nav-account" href="#/account" hidden>Sign in</a>
+      </nav>
+    </div>
+  </header>
+  <div id="demo-notice" class="demo-notice" hidden></div>
+
+  <main id="main" tabindex="-1">
+    <noscript>
+      <div class="container page">
+        <p>JobConnect needs JavaScript turned on in your browser.</p>
+      </div>
+    </noscript>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>
+        JobConnect is a prototype from the Mississippi State University AI Innovation Hub,
+        built to help Mississippi job seekers. It is not an official Mississippi Department of
+        Employment Security (MDES) website.
+      </p>
+      <p>
+        Matches are suggestions based on your resume. A match score is not a prediction that
+        you will be hired. Always check the full posting before you apply.
+      </p>
+      <p><a href="#/about">About JobConnect: how matching works, privacy, and known limits</a></p>
+      <p class="small">
+        This site uses information from O*NET OnLine by the U.S. Department of Labor,
+        Employment and Training Administration (USDOL/ETA), used under the
+        <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener noreferrer">CC BY 4.0</a>
+        license. O*NET is a trademark of USDOL/ETA.
+      </p>
+    </div>
+  </footer>
+
+  <dialog id="job-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-inner">
+      <button type="button" class="dialog-close button button-secondary button-small">Close</button>
+      <div id="job-dialog-body"></div>
+    </div>
+  </dialog>
+</body>
+</html>

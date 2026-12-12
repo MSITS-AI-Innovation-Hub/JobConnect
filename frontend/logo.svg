@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="JobConnect">
+  <!-- JobConnect mark: a lowercase j with a gold dot, in the site's blue and gold -->
+  <rect width="64" height="64" rx="16" fill="#005488"/>
+  <circle cx="37" cy="15" r="5.5" fill="#feca5d"/>
+  <path d="M37 27V41a10 10 0 0 1-20 0" fill="none" stroke="#ffffff" stroke-width="7.5"
+        stroke-linecap="round"/>
+</svg>
