@@ -1,0 +1,129 @@
+O*NET-SOC Code,Title,Reported Job Title,Shown in My Next Move
+13-2099.01,Financial Quantitative Analysts,Investment Portfolio Control Consultant,N
+13-2099.01,Financial Quantitative Analysts,Investment Strategist,Y
+13-2099.01,Financial Quantitative Analysts,Portfolio Manager,Y
+13-2099.01,Financial Quantitative Analysts,Quantitative Analyst,Y
+13-2099.01,Financial Quantitative Analysts,Quantitative Equity Analyst,Y
+13-2099.01,Financial Quantitative Analysts,Quantitative Research Analyst,N
+13-2099.01,Financial Quantitative Analysts,Quantitative Strategy Analyst,N
+13-2099.01,Financial Quantitative Analysts,Research Analyst,N
+15-1243.00,Database Architects,Data Architect,N
+15-1243.00,Database Architects,Data Engineer,N
+15-1243.00,Database Architects,Data Officer,N
+15-1243.00,Database Architects,Database Analyst,Y
+15-1243.00,Database Architects,Database Architect,N
+15-1243.00,Database Architects,Database Consultant,N
+15-1243.00,Database Architects,Database Developer,Y
+15-1243.00,Database Architects,Database Programmer,Y
+15-1243.00,Database Architects,Enterprise Architect,N
+15-1243.00,Database Architects,Information Architect,Y
+15-1252.00,Software Developers,Application Developer,N
+15-1252.00,Software Developers,Application Integration Engineer,N
+15-1252.00,Software Developers,Developer,Y
+15-1252.00,Software Developers,DevOps Engineer (Development Operations Engineer),N
+15-1252.00,Software Developers,Infrastructure Engineer,N
+15-1252.00,Software Developers,Software Architect,Y
+15-1252.00,Software Developers,Software Developer,Y
+15-1252.00,Software Developers,Software Development Engineer,N
+15-1252.00,Software Developers,Software Engineer,Y
+15-1252.00,Software Developers,Systems Engineer,N
+15-1253.00,Software Quality Assurance Analysts and Testers,Automation Tester,N
+15-1253.00,Software Quality Assurance Analysts and Testers,Information Technology Analyst (IT Analyst),N
+15-1253.00,Software Quality Assurance Analysts and Testers,Quality Assurance Analyst (QA Analyst),Y
+15-1253.00,Software Quality Assurance Analysts and Testers,Quality Assurance Engineer (QA Engineer),N
+15-1253.00,Software Quality Assurance Analysts and Testers,Quality Engineer,N
+15-1253.00,Software Quality Assurance Analysts and Testers,Software Quality Assurance Analyst (SQA Analyst),N
+15-1253.00,Software Quality Assurance Analysts and Testers,Software Quality Assurance Engineer (SQA Engineer),Y
+15-1253.00,Software Quality Assurance Analysts and Testers,Software Quality Engineer,Y
+15-1253.00,Software Quality Assurance Analysts and Testers,Software Test Engineer,Y
+15-1253.00,Software Quality Assurance Analysts and Testers,Test Engineer,N
+15-1254.00,Web Developers,Technology Applications Engineer,N
+15-1254.00,Web Developers,Web Architect,Y
+15-1254.00,Web Developers,Web Design Specialist,Y
+15-1254.00,Web Developers,Web Developer,Y
+15-1254.00,Web Developers,Webmaster,Y
+15-2041.00,Statisticians,Database Analyst,Y
+15-2041.00,Statisticians,Demographer,N
+15-2041.00,Statisticians,Education Research Analyst,N
+15-2041.00,Statisticians,Mathematical Statistician,Y
+15-2041.00,Statisticians,Psychometric Consultant,N
+15-2041.00,Statisticians,Quantitative Methodologist,N
+15-2041.00,Statisticians,Statistical Analyst,Y
+15-2041.00,Statisticians,Statistical Consultant,N
+15-2041.00,Statisticians,Statistical Reporting Analyst,N
+15-2041.00,Statisticians,Statistician,Y
+15-2051.01,Business Intelligence Analysts,Business Analyst,N
+15-2051.01,Business Intelligence Analysts,Business Intelligence Analyst (BI Analyst),Y
+15-2051.01,Business Intelligence Analysts,Business Intelligence Consultant (BI Consultant),N
+15-2051.01,Business Intelligence Analysts,Business Intelligence Coordinator (BI Coordinator),N
+15-2051.01,Business Intelligence Analysts,Business Intelligence Specialist (BI Specialist),N
+15-2051.01,Business Intelligence Analysts,Competitive Intelligence Analyst,Y
+15-2051.01,Business Intelligence Analysts,Intelligence Analyst,Y
+15-2051.01,Business Intelligence Analysts,Market Intelligence Analyst,N
+15-2051.01,Business Intelligence Analysts,Market Intelligence Consultant,Y
+15-2051.01,Business Intelligence Analysts,Strategic Business and Technology Intelligence Consultant,N
+15-2051.02,Clinical Data Managers,Clinical Data Management Director (CDM Director),Y
+15-2051.02,Clinical Data Managers,Clinical Data Management Manager (CDM Manager),Y
+15-2051.02,Clinical Data Managers,Clinical Data Manager,Y
+15-2051.02,Clinical Data Managers,Clinical Informatics Manager,N
+15-2051.02,Clinical Data Managers,Data Deliverables Manager,N
+15-2051.02,Clinical Data Managers,Data Management Manager,Y
+29-1141.00,Registered Nurses,Certified Operating Room Nurse (CNOR),N
+29-1141.00,Registered Nurses,Charge Nurse,Y
+29-1141.00,Registered Nurses,Emergency Department RN (Emergency Department Registered Nurse),Y
+29-1141.00,Registered Nurses,Oncology RN (Oncology Registered Nurse),N
+29-1141.00,Registered Nurses,Operating Room Registered Nurse (OR RN),Y
+29-1141.00,Registered Nurses,Psychiatric RN (Psychiatric Registered Nurse),N
+29-1141.00,Registered Nurses,Relief Charge Nurse,N
+29-1141.00,Registered Nurses,School Nurse,N
+29-1141.00,Registered Nurses,Staff Nurse,Y
+29-1141.00,Registered Nurses,Staff RN (Staff Registered Nurse),N
+29-1141.01,Acute Care Nurses,Acute Care Nurse,N
+29-1141.01,Acute Care Nurses,Cardiac Interventional Care Nurse,N
+29-1141.01,Acute Care Nurses,Cardiovascular ICU Nurse (Cardiovascular Intense Care Unit Nurse),Y
+29-1141.01,Acute Care Nurses,Cardiovascular Surgery Acute Care Nurse Practitioner (Cardiovascular Surgery ACNP),Y
+29-1141.01,Acute Care Nurses,Charge Nurse,Y
+29-1141.01,Acute Care Nurses,DSU Nurse (Day Surgery Unit Nurse),N
+29-1141.01,Acute Care Nurses,MSN (Medical Surgical Nurse),N
+29-1141.01,Acute Care Nurses,PCU RN (Progressive Care Unit Registered Nurse),N
+29-1141.01,Acute Care Nurses,Staff Nurse,Y
+29-1141.01,Acute Care Nurses,Vascular Access Registered Nurse (Vascular Access RN),N
+43-5011.00,Cargo and Freight Agents,Air Export Specialist,Y
+43-5011.00,Cargo and Freight Agents,Drop Shipment Clerk,Y
+43-5011.00,Cargo and Freight Agents,Freight Broker,N
+43-5011.00,Cargo and Freight Agents,Intermodal Dispatcher,N
+43-5011.00,Cargo and Freight Agents,International Coordinator,N
+43-5011.00,Cargo and Freight Agents,Load Planner,N
+43-5011.00,Cargo and Freight Agents,Logistics Coordinator,Y
+43-5011.00,Cargo and Freight Agents,Logistics Service Representative,Y
+43-5011.00,Cargo and Freight Agents,Ship Broker,N
+43-5011.00,Cargo and Freight Agents,Traffic and Documentation Clerk,N
+43-5011.01,Freight Forwarders,Air Export Agent,Y
+43-5011.01,Freight Forwarders,Air Export Coordinator,Y
+43-5011.01,Freight Forwarders,Export Coordinator,N
+43-5011.01,Freight Forwarders,Freight Forwarder,Y
+43-5011.01,Freight Forwarders,GSA Coordinator (General Services Administration Coordinator),Y
+43-5011.01,Freight Forwarders,Import Agent,N
+43-5011.01,Freight Forwarders,Ocean Export Specialist,N
+43-5011.01,Freight Forwarders,Relocation Coordinator,N
+43-5011.01,Freight Forwarders,Route Specialist,N
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,CDL Driver (Commercial Driver's License Driver),N
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Driver,Y
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Line Haul Driver,Y
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Log Truck Driver,N
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Over the Road Driver (OTR Driver),Y
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Production Truck Driver,N
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Road Driver,N
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Semi Truck Driver,N
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Tractor Trailer Driver,N
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Truck Driver,Y
+53-3033.00,Light Truck Drivers,Bulk Delivery Driver,N
+53-3033.00,Light Truck Drivers,Delivery Driver,Y
+53-3033.00,Light Truck Drivers,Driver,Y
+53-3033.00,Light Truck Drivers,Light Truck Driver,N
+53-3033.00,Light Truck Drivers,Package Car Driver,Y
+53-3033.00,Light Truck Drivers,Package Delivery Driver,N
+53-3033.00,Light Truck Drivers,Route Driver,N
+53-3033.00,Light Truck Drivers,Service Provider,N
+53-3033.00,Light Truck Drivers,Truck Driver,Y
+53-3033.00,Light Truck Drivers,Warehouse Driver,N

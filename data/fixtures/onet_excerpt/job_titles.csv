@@ -1,0 +1,862 @@
+O*NET-SOC Code,Title,Job Title,Short Title,Source(s)
+13-2099.00,"Financial Specialists, All Other",Adjuster,,04
+13-2099.00,"Financial Specialists, All Other",Bail Agent,,09
+13-2099.00,"Financial Specialists, All Other",Bail Bond Agent,,09
+13-2099.00,"Financial Specialists, All Other",Bail Bondsman,,"04,07"
+13-2099.00,"Financial Specialists, All Other",Bank and Savings Securities Trader,,"04,07"
+13-2099.00,"Financial Specialists, All Other",Bondsman,,"04,07"
+13-2099.00,"Financial Specialists, All Other",Escrow Agent,,09
+13-2099.00,"Financial Specialists, All Other",Escrow Closer,,09
+13-2099.00,"Financial Specialists, All Other",Estate Administrator,,"04,07"
+13-2099.00,"Financial Specialists, All Other",Executor of Estate,,"04,07"
+13-2099.00,"Financial Specialists, All Other",Financial Aid Coordinator,,09
+13-2099.00,"Financial Specialists, All Other",Financial Aid Officer,,"04,07"
+13-2099.00,"Financial Specialists, All Other",Futures Trader,,09
+13-2099.00,"Financial Specialists, All Other",Installment Dealer,,"04,07"
+13-2099.00,"Financial Specialists, All Other",Letter-of-Credit Document Examiner,,08
+13-2099.00,"Financial Specialists, All Other",Licensed Bondsman,,"04,07"
+13-2099.00,"Financial Specialists, All Other",Operations Officer,,"04,07"
+13-2099.00,"Financial Specialists, All Other",Professional Bondsman,,"04,07"
+13-2099.00,"Financial Specialists, All Other",Purser,,04
+13-2099.00,"Financial Specialists, All Other",Rate Analyst,,"04,07"
+13-2099.00,"Financial Specialists, All Other",Rate Engineer,,"04,07"
+13-2099.00,"Financial Specialists, All Other",Ship Purser,,04
+13-2099.01,Financial Quantitative Analysts,Analyst,,10
+13-2099.01,Financial Quantitative Analysts,Data Analyst,,10
+13-2099.01,Financial Quantitative Analysts,Equity Analyst,,10
+13-2099.01,Financial Quantitative Analysts,Equity Structurer,,08
+13-2099.01,Financial Quantitative Analysts,Finance Analyst,,10
+13-2099.01,Financial Quantitative Analysts,Financial Analyst,,10
+13-2099.01,Financial Quantitative Analysts,Financial Engineer,,"08,10"
+13-2099.01,Financial Quantitative Analysts,Financial Quantitative Analyst,,08
+13-2099.01,Financial Quantitative Analysts,Investment Associate,,10
+13-2099.01,Financial Quantitative Analysts,Investment Portfolio Control Consultant,,02
+13-2099.01,Financial Quantitative Analysts,Investment Strategist,,02
+13-2099.01,Financial Quantitative Analysts,Model Risk Manager,,10
+13-2099.01,Financial Quantitative Analysts,Model Validation Analyst,,10
+13-2099.01,Financial Quantitative Analysts,Portfolio Manager,,02
+13-2099.01,Financial Quantitative Analysts,Predictive Modeler,,10
+13-2099.01,Financial Quantitative Analysts,Private Equity Analyst,,10
+13-2099.01,Financial Quantitative Analysts,Private Equity Associate,,10
+13-2099.01,Financial Quantitative Analysts,Quantitative Analyst,,"02,08,10"
+13-2099.01,Financial Quantitative Analysts,Quantitative Equity Analyst,,02
+13-2099.01,Financial Quantitative Analysts,Quantitative Financial Analyst,,10
+13-2099.01,Financial Quantitative Analysts,Quantitative Model Analyst,,10
+13-2099.01,Financial Quantitative Analysts,Quantitative Model Validation Analyst,,10
+13-2099.01,Financial Quantitative Analysts,Quantitative Modeler,,10
+13-2099.01,Financial Quantitative Analysts,Quantitative Research Analyst,,"02,10"
+13-2099.01,Financial Quantitative Analysts,Quantitative Researcher,,10
+13-2099.01,Financial Quantitative Analysts,Quantitative Risk Analyst,,10
+13-2099.01,Financial Quantitative Analysts,Quantitative Strategist,,10
+13-2099.01,Financial Quantitative Analysts,Quantitative Strategy Analyst,,02
+13-2099.01,Financial Quantitative Analysts,Quantitative Validation Model Analyst,,10
+13-2099.01,Financial Quantitative Analysts,Research Analyst,,02
+13-2099.01,Financial Quantitative Analysts,Risk Model Auditor,,10
+13-2099.01,Financial Quantitative Analysts,Structurer,,08
+15-1243.00,Database Architects,ADP Planner (Automatic Data Processing Planner),ADP Planner,08
+15-1243.00,Database Architects,Big Data Architect,,"02,10"
+15-1243.00,Database Architects,Big Data Engineer,,01
+15-1243.00,Database Architects,Cloud Architect,,01
+15-1243.00,Database Architects,Cloud Infrastructure Architect,,10
+15-1243.00,Database Architects,Computer Architect,,08
+15-1243.00,Database Architects,Data Analyst,,08
+15-1243.00,Database Architects,Data Architect,,"02,04,08"
+15-1243.00,Database Architects,Data Engineer,,"02,08,10"
+15-1243.00,Database Architects,Data Governance Analyst,,10
+15-1243.00,Database Architects,Data Integration Specialist,,04
+15-1243.00,Database Architects,Data Management IT Specialist (Data Management Information Technology Specialist),Data Management IT Specialist,08
+15-1243.00,Database Architects,Data Manager,,08
+15-1243.00,Database Architects,Data Miner,,08
+15-1243.00,Database Architects,Data Modeler,,08
+15-1243.00,Database Architects,Data Modeling Specialist,,08
+15-1243.00,Database Architects,Data Officer,,02
+15-1243.00,Database Architects,Data Privacy Officer,,01
+15-1243.00,Database Architects,Data Recovery Planner,,08
+15-1243.00,Database Architects,Data Storage Specialist,,08
+15-1243.00,Database Architects,Data Warehouse Architect,,08
+15-1243.00,Database Architects,Data Warehouse Programmer,,01
+15-1243.00,Database Architects,Data Warehousing Engineer,,08
+15-1243.00,Database Architects,Database Analyst,,02
+15-1243.00,Database Architects,Database Architect,,02
+15-1243.00,Database Architects,Database Computer Consultant,,08
+15-1243.00,Database Architects,Database Consultant,,02
+15-1243.00,Database Architects,Database Design Analyst,,08
+15-1243.00,Database Architects,Database Designer,,08
+15-1243.00,Database Architects,Database Developer,,"02,04"
+15-1243.00,Database Architects,Database Engineer,,08
+15-1243.00,Database Architects,Database Manager,,08
+15-1243.00,Database Architects,Database Modeler,,08
+15-1243.00,Database Architects,Database Programmer,,02
+15-1243.00,Database Architects,Database Software Consultant,,08
+15-1243.00,Database Architects,Database Software Tech (Database Software Technician),Database Software Tech,08
+15-1243.00,Database Architects,Database Specialist,,08
+15-1243.00,Database Architects,DBMS Specialist (Database Management System Specialist),DBMS Specialist,08
+15-1243.00,Database Architects,Developer,,"01,08,10"
+15-1243.00,Database Architects,Enterprise Architect,,"02,08"
+15-1243.00,Database Architects,Enterprise Data Architect,,"02,10"
+15-1243.00,Database Architects,Information Architect,,02
+15-1243.00,Database Architects,Information Engineer,,08
+15-1243.00,Database Architects,Infrastructure Architect,,08
+15-1243.00,Database Architects,Internet Database Specialist,,08
+15-1243.00,Database Architects,Knowledge Architect,,08
+15-1243.00,Database Architects,Public Key Infrastructure Analyst (PKI Analyst),PKI Analyst,01
+15-1243.00,Database Architects,Server Developer,,08
+15-1243.00,Database Architects,Solutions Architect,,"02,08"
+15-1252.00,Software Developers,AI Specialist (Artificial Intelligence Specialist),AI Specialist,08
+15-1252.00,Software Developers,Application Analyst,,08
+15-1252.00,Software Developers,Application Architect,,08
+15-1252.00,Software Developers,Application Developer,,"02,04,08"
+15-1252.00,Software Developers,Application Engineer,,08
+15-1252.00,Software Developers,Application Integration Engineer,,"02,04"
+15-1252.00,Software Developers,Application Integrator,,08
+15-1252.00,Software Developers,Application Programmer,,08
+15-1252.00,Software Developers,Application Software Engineering IT Specialist (Application Software Engineering Information Technology Specialist),Application Software Engineering IT Specialist,08
+15-1252.00,Software Developers,Application Support Engineer,,01
+15-1252.00,Software Developers,Application Systems Analyst,,08
+15-1252.00,Software Developers,Application Systems Architect,,01
+15-1252.00,Software Developers,Beta Tester,,08
+15-1252.00,Software Developers,Business Application Developer,,01
+15-1252.00,Software Developers,Certified Internetwork Expert,,08
+15-1252.00,Software Developers,Commercial Drone Software Developer,,08
+15-1252.00,Software Developers,Computer Application Developer,,"04,08"
+15-1252.00,Software Developers,Computer Application Engineer,,"04,08"
+15-1252.00,Software Developers,Computer Architect,,08
+15-1252.00,Software Developers,Computer Consultant,,08
+15-1252.00,Software Developers,Computer Engineer,,08
+15-1252.00,Software Developers,Computer Programmer Analyst,,08
+15-1252.00,Software Developers,Computer Software Engineer,,08
+15-1252.00,Software Developers,Computer Systems Software Architect,,"04,08"
+15-1252.00,Software Developers,Computer Systems Software Engineer,,"04,08"
+15-1252.00,Software Developers,Developer,,"01,02,08,10"
+15-1252.00,Software Developers,DevOps Architect (Development and Operations Architect),DevOps Architect,01
+15-1252.00,Software Developers,DevOps Developer (Development and Operations Developer),DevOps Developer,01
+15-1252.00,Software Developers,DevOps Engineer (Development Operations Engineer),DevOps Engineer,"02,08"
+15-1252.00,Software Developers,Drone Software Development Engineer,,08
+15-1252.00,Software Developers,EDP System Engineer (Electronic Data Processing System Engineer),EDP System Engineer,08
+15-1252.00,Software Developers,Embedded Engineer,,08
+15-1252.00,Software Developers,Embedded Software Engineer,,01
+15-1252.00,Software Developers,Embedded Systems Software Developer,,"04,08"
+15-1252.00,Software Developers,Enterprise Systems Engineer,,"04,08"
+15-1252.00,Software Developers,Extract Transform Load Developer,,01
+15-1252.00,Software Developers,Full Stack Developer,,10
+15-1252.00,Software Developers,Full Stack Engineer,,10
+15-1252.00,Software Developers,Full Stack Software Engineer,,10
+15-1252.00,Software Developers,Game Developer,,08
+15-1252.00,Software Developers,Game Engineer,,08
+15-1252.00,Software Developers,Graphic Engineer,,08
+15-1252.00,Software Developers,Implementation Specialist,,08
+15-1252.00,Software Developers,Information Architect,,08
+15-1252.00,Software Developers,Infrastructure Engineer,,02
+15-1252.00,Software Developers,Interface Designer,,08
+15-1252.00,Software Developers,Internet Application Developer,,08
+15-1252.00,Software Developers,Internet Consultant,,08
+15-1252.00,Software Developers,Knowledge Management Application Developer,,08
+15-1252.00,Software Developers,Mainframe Systems Programmer,,08
+15-1252.00,Software Developers,Mobile Application Developer,,"01,04"
+15-1252.00,Software Developers,Mobile Device Developer,,01
+15-1252.00,Software Developers,Operating System Designer (OS Designer),OS Designer,08
+15-1252.00,Software Developers,Operating System Specialist (OS Specialist),OS Specialist,08
+15-1252.00,Software Developers,Publishing Systems Analyst,,08
+15-1252.00,Software Developers,Secure Software Assessor,,08
+15-1252.00,Software Developers,Server Engineer,,08
+15-1252.00,Software Developers,Simulation Developer,,08
+15-1252.00,Software Developers,Site Reliability Engineer,,10
+15-1252.00,Software Developers,SOA Developer (Service Oriented Architecture Developer),SOA Developer,01
+15-1252.00,Software Developers,Software Application Architect,,"04,08"
+15-1252.00,Software Developers,Software Application Designer,,"04,08"
+15-1252.00,Software Developers,Software Application Developer,,08
+15-1252.00,Software Developers,Software Application Engineer,,"04,08"
+15-1252.00,Software Developers,Software Application Specialist,,08
+15-1252.00,Software Developers,Software Architect,,02
+15-1252.00,Software Developers,Software Computer Specialist,,08
+15-1252.00,Software Developers,Software Design Engineer,,08
+15-1252.00,Software Developers,Software Designer,,08
+15-1252.00,Software Developers,Software Developer,,"02,08"
+15-1252.00,Software Developers,Software Development Engineer,,02
+15-1252.00,Software Developers,Software Engineer,,"02,04,08,10"
+15-1252.00,Software Developers,Software Engineering Systems IT Specialist (Software Engineering Systems Information Technology Specialist),Software Engineering Systems IT Specialist,08
+15-1252.00,Software Developers,Software Quality Engineer (SQE),SQE,08
+15-1252.00,Software Developers,Software Requirements Engineer (SRE),SRE,08
+15-1252.00,Software Developers,Software Systems Developer,,04
+15-1252.00,Software Developers,Software Systems Engineer,,"04,08"
+15-1252.00,Software Developers,Software Writer,,08
+15-1252.00,Software Developers,Solution Architect,,08
+15-1252.00,Software Developers,Solution Engineer,,01
+15-1252.00,Software Developers,Solutions Architect,,10
+15-1252.00,Software Developers,Systems Analyst Engineer,,08
+15-1252.00,Software Developers,Systems Coordinator,,08
+15-1252.00,Software Developers,Systems Engineer,,"02,08"
+15-1252.00,Software Developers,Systems Integration Engineer,,08
+15-1252.00,Software Developers,Systems Software Designer,,"04,08"
+15-1252.00,Software Developers,Systems Software Engineer,,08
+15-1252.00,Software Developers,Systems Software Specialist,,"04,08"
+15-1252.00,Software Developers,Systems Support Engineer,,08
+15-1252.00,Software Developers,UI Designer (User Interface Designer),UI Designer,08
+15-1252.00,Software Developers,Usability Engineer,,08
+15-1252.00,Software Developers,Video Game Engineer,,08
+15-1252.00,Software Developers,XML Developer (Extensible Markup Language Developer),XML Developer,01
+15-1253.00,Software Quality Assurance Analysts and Testers,Application Integrator,,08
+15-1253.00,Software Quality Assurance Analysts and Testers,Applications Analyst,,08
+15-1253.00,Software Quality Assurance Analysts and Testers,Applications Quality Assurance Specialist (Applications QA Specialist),Applications QA Specialist,08
+15-1253.00,Software Quality Assurance Analysts and Testers,Applications Software Engineering Information Technology Specialist (Applications Software Engineering IT Specialist),Applications Software Engineering IT Specialist,08
+15-1253.00,Software Quality Assurance Analysts and Testers,Applications System Analyst,,08
+15-1253.00,Software Quality Assurance Analysts and Testers,Applications Tester,,04
+15-1253.00,Software Quality Assurance Analysts and Testers,Automation Specialist,,10
+15-1253.00,Software Quality Assurance Analysts and Testers,Automation Tester,,"02,08"
+15-1253.00,Software Quality Assurance Analysts and Testers,Beta Tester,,08
+15-1253.00,Software Quality Assurance Analysts and Testers,Bug Bounty Hunter,,01
+15-1253.00,Software Quality Assurance Analysts and Testers,Computer Consultant,,02
+15-1253.00,Software Quality Assurance Analysts and Testers,Data Modeler,,08
+15-1253.00,Software Quality Assurance Analysts and Testers,Game Tester,,08
+15-1253.00,Software Quality Assurance Analysts and Testers,Implementation Specialist,,08
+15-1253.00,Software Quality Assurance Analysts and Testers,Information Technology Analyst (IT Analyst),IT Analyst,02
+15-1253.00,Software Quality Assurance Analysts and Testers,Information Technology Consultant (IT Consultant),IT Consultant,08
+15-1253.00,Software Quality Assurance Analysts and Testers,IT Performance Analyst (Information Technology Performance Analyst),IT Performance Analyst,01
+15-1253.00,Software Quality Assurance Analysts and Testers,Malware Analyst,,01
+15-1253.00,Software Quality Assurance Analysts and Testers,Performance Tester,,10
+15-1253.00,Software Quality Assurance Analysts and Testers,Quality Analyst,,08
+15-1253.00,Software Quality Assurance Analysts and Testers,Quality Assurance Analyst (QA Analyst),QA Analyst,02
+15-1253.00,Software Quality Assurance Analysts and Testers,Quality Assurance Automation Engineer (QA Automation Engineer),QA Automation Engineer,01
+15-1253.00,Software Quality Assurance Analysts and Testers,Quality Assurance Engineer (QA Engineer),QA Engineer,"02,08"
+15-1253.00,Software Quality Assurance Analysts and Testers,Quality Assurance Specialist (QA Specialist),QA Specialist,08
+15-1253.00,Software Quality Assurance Analysts and Testers,Quality Assurance Tester (QA Tester),QA Tester,08
+15-1253.00,Software Quality Assurance Analysts and Testers,Quality Engineer,,"02,08"
+15-1253.00,Software Quality Assurance Analysts and Testers,Secure Software Assessor,,08
+15-1253.00,Software Quality Assurance Analysts and Testers,Server Engineer,,08
+15-1253.00,Software Quality Assurance Analysts and Testers,Software Application Quality Assurance Specialist (Software Application QA Specialist),Software Application QA Specialist,01
+15-1253.00,Software Quality Assurance Analysts and Testers,Software Application Support Specialist,,01
+15-1253.00,Software Quality Assurance Analysts and Testers,Software Development Test Engineer,,10
+15-1253.00,Software Quality Assurance Analysts and Testers,Software Installer,,08
+15-1253.00,Software Quality Assurance Analysts and Testers,Software Quality Assurance Analyst (SQA Analyst),SQA Analyst,02
+15-1253.00,Software Quality Assurance Analysts and Testers,Software Quality Assurance Consultant (Software QA Consultant),Software QA Consultant,10
+15-1253.00,Software Quality Assurance Analysts and Testers,Software Quality Assurance Engineer (SQA Engineer),SQA Engineer,02
+15-1253.00,Software Quality Assurance Analysts and Testers,Software Quality Assurance Specialist (SQA Specialist),SQA Specialist,08
+15-1253.00,Software Quality Assurance Analysts and Testers,Software Quality Assurance Technician (SQA Technician),SQA Technician,04
+15-1253.00,Software Quality Assurance Analysts and Testers,Software Quality Control Specialist (Software QC Specialist),Software QC Specialist,04
+15-1253.00,Software Quality Assurance Analysts and Testers,Software Quality Engineer,,"02,04"
+15-1253.00,Software Quality Assurance Analysts and Testers,Software Quality Tester,,08
+15-1253.00,Software Quality Assurance Analysts and Testers,Software Requirements Engineer,,08
+15-1253.00,Software Quality Assurance Analysts and Testers,Software Systems Engineer,,08
+15-1253.00,Software Quality Assurance Analysts and Testers,Software Test Analyst,,08
+15-1253.00,Software Quality Assurance Analysts and Testers,Software Test Engineer,,"02,04,10"
+15-1253.00,Software Quality Assurance Analysts and Testers,Software Tester,,08
+15-1253.00,Software Quality Assurance Analysts and Testers,Software Testing Specialist,,08
+15-1253.00,Software Quality Assurance Analysts and Testers,Solution Architect,,08
+15-1253.00,Software Quality Assurance Analysts and Testers,Solutions Architect,,08
+15-1253.00,Software Quality Assurance Analysts and Testers,System Testing and Evaluation Specialist,,08
+15-1253.00,Software Quality Assurance Analysts and Testers,Systems Analyst,,08
+15-1253.00,Software Quality Assurance Analysts and Testers,Systems Analyst Engineer,,08
+15-1253.00,Software Quality Assurance Analysts and Testers,Systems Coordinator,,08
+15-1253.00,Software Quality Assurance Analysts and Testers,Systems Integration Engineer,,08
+15-1253.00,Software Quality Assurance Analysts and Testers,Systems Software Quality Assurance Specialist (Systems Software QA Specialist),Systems Software QA Specialist,08
+15-1253.00,Software Quality Assurance Analysts and Testers,Systems Software Specialist,,08
+15-1253.00,Software Quality Assurance Analysts and Testers,Systems Support Engineer,,08
+15-1253.00,Software Quality Assurance Analysts and Testers,Systems Tester,,08
+15-1253.00,Software Quality Assurance Analysts and Testers,Systems Tester Analyst,,01
+15-1253.00,Software Quality Assurance Analysts and Testers,Technical Support Engineer,,08
+15-1253.00,Software Quality Assurance Analysts and Testers,Technology Analyst,,01
+15-1253.00,Software Quality Assurance Analysts and Testers,Test Automation Engineer,,08
+15-1253.00,Software Quality Assurance Analysts and Testers,Test Engineer,,02
+15-1253.00,Software Quality Assurance Analysts and Testers,Usability Engineer,,08
+15-1253.00,Software Quality Assurance Analysts and Testers,User Experience Designer (UX Designer),UX Designer,08
+15-1253.00,Software Quality Assurance Analysts and Testers,User Interface and User Experience Architect (UI/UX Architect),UI/UX Architect,01
+15-1253.00,Software Quality Assurance Analysts and Testers,User Interface and User Experience Designer (UI/UX Designer),UI/UX Designer,01
+15-1253.00,Software Quality Assurance Analysts and Testers,User Interface Designer (UI Designer),UI Designer,08
+15-1253.00,Software Quality Assurance Analysts and Testers,Validation Engineer,,10
+15-1254.00,Web Developers,Back End Developer,,10
+15-1254.00,Web Developers,Back End Engineer,,10
+15-1254.00,Web Developers,Back End Software Engineer,,10
+15-1254.00,Web Developers,Back-End Web Developer,,01
+15-1254.00,Web Developers,Computer Graphic Artist,,08
+15-1254.00,Web Developers,Computer Graphic Designer,,08
+15-1254.00,Web Developers,Front End Developer,,08
+15-1254.00,Web Developers,Front End Engineer,,10
+15-1254.00,Web Developers,Front End React Developer,,10
+15-1254.00,Web Developers,Front End Software Engineer,,10
+15-1254.00,Web Developers,Front End Web Developer,,08
+15-1254.00,Web Developers,Full Stack Developer,,10
+15-1254.00,Web Developers,Full Stack Web Developer,,10
+15-1254.00,Web Developers,HTML Developer (HyperText Markup Language Developer),HTML Developer,01
+15-1254.00,Web Developers,Interface Designer,,08
+15-1254.00,Web Developers,Internet Application Developer,,08
+15-1254.00,Web Developers,Internet Architect,,08
+15-1254.00,Web Developers,Internet Developer,,08
+15-1254.00,Web Developers,Internet Site Designer,,08
+15-1254.00,Web Developers,Internet Specialist,,08
+15-1254.00,Web Developers,Intranet Developer,,"04,08"
+15-1254.00,Web Developers,JavaScript Developer,,01
+15-1254.00,Web Developers,jQuery Developer,,01
+15-1254.00,Web Developers,Node.js Developer,,01
+15-1254.00,Web Developers,PHP Developer (Personal Home Page Developer),PHP Developer,08
+15-1254.00,Web Developers,PHP Web Developer (Personal Home Page Web Developer),PHP Web Developer,08
+15-1254.00,Web Developers,PHP Website Developer,,08
+15-1254.00,Web Developers,React.js Developer,,01
+15-1254.00,Web Developers,Ruby on Rails Developer,,01
+15-1254.00,Web Developers,Salesforce Developer,,01
+15-1254.00,Web Developers,Tableau Developer,,01
+15-1254.00,Web Developers,Technology Applications Engineer,,02
+15-1254.00,Web Developers,UI Developer (User Interface Developer),UI Developer,10
+15-1254.00,Web Developers,Web Application Developer,,01
+15-1254.00,Web Developers,Web Applications Developer,,"04,08"
+15-1254.00,Web Developers,Web Architect,,"02,04"
+15-1254.00,Web Developers,Web Consultant,,01
+15-1254.00,Web Developers,Web Content Developer,,"04,08"
+15-1254.00,Web Developers,Web Design Specialist,,02
+15-1254.00,Web Developers,Web Developer,,"02,04"
+15-1254.00,Web Developers,Web Engineer,,08
+15-1254.00,Web Developers,Web Infrastructure Developer,,01
+15-1254.00,Web Developers,Web Page Developer,,08
+15-1254.00,Web Developers,Web Producer,,08
+15-1254.00,Web Developers,Web Programmer,,08
+15-1254.00,Web Developers,Web Site Designer,,08
+15-1254.00,Web Developers,Web Site Developer,,08
+15-1254.00,Web Developers,Web Site Specialist,,08
+15-1254.00,Web Developers,Web Software Engineer,,08
+15-1254.00,Web Developers,Web Specialist,,08
+15-1254.00,Web Developers,Web Technician,,01
+15-1254.00,Web Developers,Webmaster,,02
+15-1254.00,Web Developers,Webmaster Analyst,,01
+15-1254.00,Web Developers,Website Manager,,01
+15-1254.00,Web Developers,Websphere Administrator,,01
+15-1254.00,Web Developers,WordPress Developer,,01
+15-1254.00,Web Developers,XML Developer (Extensible Markup Language Developer),XML Developer,01
+15-2041.00,Statisticians,Analytical Statistician,,"04,07"
+15-2041.00,Statisticians,Applied Scientist,,10
+15-2041.00,Statisticians,Applied Statistician,,"04,07,08"
+15-2041.00,Statisticians,Biometrician,,"02,04,07"
+15-2041.00,Statisticians,Clinical Analyst,,10
+15-2041.00,Statisticians,Data Analyst,,"03,08,10"
+15-2041.00,Statisticians,Data Analyst Specialist,,10
+15-2041.00,Statisticians,Data Analytics Specialist,,10
+15-2041.00,Statisticians,Data Coordinator,,10
+15-2041.00,Statisticians,Data Engineer,,10
+15-2041.00,Statisticians,Data Manager,,"02,08"
+15-2041.00,Statisticians,Data Modeler,,10
+15-2041.00,Statisticians,Data Science Specialist,,10
+15-2041.00,Statisticians,Data Specialist,,10
+15-2041.00,Statisticians,Data Support Specialist,,10
+15-2041.00,Statisticians,Database Analyst,,"02,08"
+15-2041.00,Statisticians,Demographer,,02
+15-2041.00,Statisticians,Education Research Analyst,,"02,08"
+15-2041.00,Statisticians,Environmental Statistician,,"02,04"
+15-2041.00,Statisticians,Financial Analyst,,"02,08"
+15-2041.00,Statisticians,Mathematical Statistician,,"02,04,07,08"
+15-2041.00,Statisticians,Psychometric Consultant,,02
+15-2041.00,Statisticians,Quantitative Methodologist,,02
+15-2041.00,Statisticians,Research Statistician,,10
+15-2041.00,Statisticians,Sampling Expert,,"04,07"
+15-2041.00,Statisticians,Sports Statistician,,09
+15-2041.00,Statisticians,Statistical Analyst,,"02,04,07,10"
+15-2041.00,Statisticians,Statistical Consultant,,02
+15-2041.00,Statisticians,Statistical Data Analyst,,10
+15-2041.00,Statisticians,Statistical Engineer,,"04,07"
+15-2041.00,Statisticians,Statistical Programmer,,10
+15-2041.00,Statisticians,Statistical Programming Analyst,,10
+15-2041.00,Statisticians,Statistical Reporting Analyst,,"02,04,08"
+15-2041.00,Statisticians,Statistical Research Analyst,,10
+15-2041.00,Statisticians,Statistical Scientist,,10
+15-2041.00,Statisticians,Statistician,,"02,04,08,10"
+15-2041.00,Statisticians,Survey Statistician,,"04,07"
+15-2041.00,Statisticians,Time Study Statistician,,"04,07"
+15-2041.00,Statisticians,Trend Investigator,,"02,08"
+15-2051.00,Data Scientists,Analytics Consultant,,08
+15-2051.00,Data Scientists,Applied Scientist,,08
+15-2051.00,Data Scientists,Data Analyst,,08
+15-2051.00,Data Scientists,Data Analytic Scientist,,08
+15-2051.00,Data Scientists,Data Analytics Scientist,,10
+15-2051.00,Data Scientists,Data Analytics Specialist,,"04,08"
+15-2051.00,Data Scientists,Data Architect,,08
+15-2051.00,Data Scientists,Data Consultant,,08
+15-2051.00,Data Scientists,Data Economist,,08
+15-2051.00,Data Scientists,Data Engineer,,08
+15-2051.00,Data Scientists,Data Management Scientist,,08
+15-2051.00,Data Scientists,Data Mining Analyst,,"04,08"
+15-2051.00,Data Scientists,Data Modeler,,08
+15-2051.00,Data Scientists,Data Quality Analyst,,01
+15-2051.00,Data Scientists,Data Science Engineer,,08
+15-2051.00,Data Scientists,Data Science Intern,,10
+15-2051.00,Data Scientists,Data Specialist,,08
+15-2051.00,Data Scientists,Machine Learning Data Scientist,,10
+15-2051.00,Data Scientists,Machine Learning Engineer,,10
+15-2051.00,Data Scientists,Machine Learning Scientist,,08
+15-2051.00,Data Scientists,Machine Learning Software Engineer,,10
+15-2051.00,Data Scientists,Marketing Data Scientist,,10
+15-2051.00,Data Scientists,Psychometric Consultant,,08
+15-2051.00,Data Scientists,Quantitative Methodologist,,08
+15-2051.00,Data Scientists,Quantitative Researcher,,08
+15-2051.00,Data Scientists,Research Analyst,,08
+15-2051.00,Data Scientists,Research Scientist,,08
+15-2051.00,Data Scientists,Statistical Analyst,,08
+15-2051.00,Data Scientists,Statistical Consultant,,08
+15-2051.01,Business Intelligence Analysts,Analytical Data Miner,,08
+15-2051.01,Business Intelligence Analysts,Business Analyst,,"01,02,10"
+15-2051.01,Business Intelligence Analysts,Business Consultant,,10
+15-2051.01,Business Intelligence Analysts,Business Data Analyst,,10
+15-2051.01,Business Intelligence Analysts,Business Database Analyst,,08
+15-2051.01,Business Intelligence Analysts,Business Information Analyst,,10
+15-2051.01,Business Intelligence Analysts,Business Intelligence Analyst (BI Analyst),BI Analyst,"02,08,10"
+15-2051.01,Business Intelligence Analysts,Business Intelligence Consultant (BI Consultant),BI Consultant,02
+15-2051.01,Business Intelligence Analysts,Business Intelligence Coordinator (BI Coordinator),BI Coordinator,02
+15-2051.01,Business Intelligence Analysts,Business Intelligence Engineer,,"03,08"
+15-2051.01,Business Intelligence Analysts,Business Intelligence Specialist (BI Specialist),BI Specialist,02
+15-2051.01,Business Intelligence Analysts,Business Process Analyst,,10
+15-2051.01,Business Intelligence Analysts,Business Systems Analyst,,"02,10"
+15-2051.01,Business Intelligence Analysts,Business Systems Consultant,,10
+15-2051.01,Business Intelligence Analysts,Business Technology Consultant,,01
+15-2051.01,Business Intelligence Analysts,Competitive Intelligence Analyst,,"02,08"
+15-2051.01,Business Intelligence Analysts,Data Analyst,,"02,08,10"
+15-2051.01,Business Intelligence Analysts,EDI Analyst (Electronic Data Interchange Analyst),EDI Analyst,01
+15-2051.01,Business Intelligence Analysts,Information Analyst,,08
+15-2051.01,Business Intelligence Analysts,Information Specialist,,08
+15-2051.01,Business Intelligence Analysts,Intelligence Analyst,,02
+15-2051.01,Business Intelligence Analysts,Market Intelligence Analyst,,02
+15-2051.01,Business Intelligence Analysts,Market Intelligence Consultant,,02
+15-2051.01,Business Intelligence Analysts,Marketing Database Analyst,,08
+15-2051.01,Business Intelligence Analysts,Reporting Analyst,,08
+15-2051.01,Business Intelligence Analysts,Reports Analyst,,"08,10"
+15-2051.01,Business Intelligence Analysts,Strategic Business and Technology Intelligence Consultant,,02
+15-2051.02,Clinical Data Managers,Abstractor,,10
+15-2051.02,Clinical Data Managers,Analyst,,10
+15-2051.02,Clinical Data Managers,Application Analyst,,10
+15-2051.02,Clinical Data Managers,Application Coordinator,,10
+15-2051.02,Clinical Data Managers,Clinical Applications Director,,10
+15-2051.02,Clinical Data Managers,Clinical Biostatistics Director,,08
+15-2051.02,Clinical Data Managers,Clinical Data Abstractor,,10
+15-2051.02,Clinical Data Managers,Clinical Data Analyst,,08
+15-2051.02,Clinical Data Managers,Clinical Data Coordinator,,"08,10"
+15-2051.02,Clinical Data Managers,Clinical Data Management Director (CDM Director),CDM Director,02
+15-2051.02,Clinical Data Managers,Clinical Data Management Manager (CDM Manager),CDM Manager,02
+15-2051.02,Clinical Data Managers,Clinical Data Manager,,"02,08,10"
+15-2051.02,Clinical Data Managers,Clinical Informatics Manager,,02
+15-2051.02,Clinical Data Managers,Clinical Statistics Manager,,08
+15-2051.02,Clinical Data Managers,Clinical Trials Data Coordinator,,08
+15-2051.02,Clinical Data Managers,Data Coordinator,,10
+15-2051.02,Clinical Data Managers,Data Deliverables Manager,,02
+15-2051.02,Clinical Data Managers,Data Management Manager,,02
+15-2051.02,Clinical Data Managers,Health Informatics Analyst,,10
+15-2051.02,Clinical Data Managers,Inpatient Orders Analyst,,10
+29-1141.00,Registered Nurses,Cardiac Care Unit Nurse (CCU Nurse),CCU Nurse,"02,04"
+29-1141.00,Registered Nurses,Cardiac Nurse Specialist,,09
+29-1141.00,Registered Nurses,Central Supply Nurse,,"04,07"
+29-1141.00,Registered Nurses,Certified Operating Room Nurse (CNOR),CNOR,02
+29-1141.00,Registered Nurses,Charge Nurse,,02
+29-1141.00,Registered Nurses,Circulating Nurse,,"04,07"
+29-1141.00,Registered Nurses,Community Health Nurse,,"04,07,08"
+29-1141.00,Registered Nurses,Consultant Nurse,,08
+29-1141.00,Registered Nurses,Consulting Nurse,,"04,07"
+29-1141.00,Registered Nurses,Coronary Care Unit Nurse (CCU Nurse),CCU Nurse,"02,04"
+29-1141.00,Registered Nurses,County Nurse,,"04,07"
+29-1141.00,Registered Nurses,Delivery Nurse,,09
+29-1141.00,Registered Nurses,Dialysis Nurse,,09
+29-1141.00,Registered Nurses,Dialysis Registered Nurse (Dialysis RN),Dialysis RN,10
+29-1141.00,Registered Nurses,Discharge Planner,,09
+29-1141.00,Registered Nurses,Emergency Department RN (Emergency Department Registered Nurse),Emergency Department RN,02
+29-1141.00,Registered Nurses,Emergency Room Nurse (ER Nurse),ER Nurse,"04,07"
+29-1141.00,Registered Nurses,Emergency Room Registered Nurse (ER RN),ER RN,"02,04,10"
+29-1141.00,Registered Nurses,Endoscopy Registered Nurse (Endoscopy RN),Endoscopy RN,"02,04"
+29-1141.00,Registered Nurses,Field Nurse,,02
+29-1141.00,Registered Nurses,Flight Nurse,,"02,09"
+29-1141.00,Registered Nurses,Forensic Nurse,,09
+29-1141.00,Registered Nurses,General Duty Nurse,,"04,07,08"
+29-1141.00,Registered Nurses,Genetics Nurse,,08
+29-1141.00,Registered Nurses,Geriatric Nurse,,"02,04,07"
+29-1141.00,Registered Nurses,Home Health RN (Home Health Registered Nurse),Home Health RN,"02,10"
+29-1141.00,Registered Nurses,Hospice Registered Nurse (Hospice RN),Hospice RN,04
+29-1141.00,Registered Nurses,Industrial Nurse,,"04,07"
+29-1141.00,Registered Nurses,Industrial RN (Industrial Registered Nurse),Industrial RN,"04,07"
+29-1141.00,Registered Nurses,Industrial Staff Nurse,,"04,07"
+29-1141.00,Registered Nurses,Infection Control Nurse,,08
+29-1141.00,Registered Nurses,L and D RN (Labor and Delivery Registered Nurse),L and D RN,10
+29-1141.00,Registered Nurses,Labor and Delivery Nurse,,"02,09"
+29-1141.00,Registered Nurses,Legal Nurse Consultant (LNC),LNC,09
+29-1141.00,Registered Nurses,Maternity Nurse,,09
+29-1141.00,Registered Nurses,Med- Surg Travel RN (Medical Surgical Travel Registered Nurse),Med- Surg Travel RN,10
+29-1141.00,Registered Nurses,Med-Surg RN (Medical Surgical Registered Nurse),Med-Surg RN,10
+29-1141.00,Registered Nurses,Med-Surg Telemetry RN (Medical Surgical Telemetry Registered Nurse),Med-Surg Telemetry RN,10
+29-1141.00,Registered Nurses,Medical RN (Medical Registered Nurse),Medical RN,02
+29-1141.00,Registered Nurses,Medical-Surgical Registered Nurse (Med-Surg RN),Med-Surg RN,10
+29-1141.00,Registered Nurses,Neonatal Intensive Care Registered Nurse (NICU RN),NICU RN,10
+29-1141.00,Registered Nurses,Neonatal Nurse,,08
+29-1141.00,Registered Nurses,Nephrology Nurse,,08
+29-1141.00,Registered Nurses,Nurse,,"02,04,07,08,10"
+29-1141.00,Registered Nurses,Nurse Clinician,,"04,07"
+29-1141.00,Registered Nurses,Nurse Consultant,,"04,07"
+29-1141.00,Registered Nurses,Nurse Receptionist,,"04,07"
+29-1141.00,Registered Nurses,OB/GYN Nurse (Obstetrics/Gynecology Nurse),OB/GYN Nurse,09
+29-1141.00,Registered Nurses,Obstetrical Nurse,,04
+29-1141.00,Registered Nurses,Obstetrics Nurse (OB Nurse),OB Nurse,"04,07,09"
+29-1141.00,Registered Nurses,Obstetrics Scrub Nurse (OB Scrub Nurse),OB Scrub Nurse,"04,07"
+29-1141.00,Registered Nurses,Occupational Health Nurse,,"04,07"
+29-1141.00,Registered Nurses,Occupational Nurse,,"04,07"
+29-1141.00,Registered Nurses,Oncology Nurse,,02
+29-1141.00,Registered Nurses,Oncology RN (Oncology Registered Nurse),Oncology RN,"02,04,10"
+29-1141.00,Registered Nurses,Operating Room Registered Nurse (OR RN),OR RN,"02,10"
+29-1141.00,Registered Nurses,OR Nurse (Operating Room Nurse),OR Nurse,"04,07,10"
+29-1141.00,Registered Nurses,PACU Nurse (Post-Anesthesia Care Unit Nurse),PACU Nurse,"02,04"
+29-1141.00,Registered Nurses,PACU RN (Post Anesthesia Care Unit Registered Nurse),PACU RN,10
+29-1141.00,Registered Nurses,PACU RN (Post-Anesthesia Care Unit Registered Nurse),PACU RN,"02,10"
+29-1141.00,Registered Nurses,Pediatric Nurse,,"04,07"
+29-1141.00,Registered Nurses,Pediatric Oncology Nurse,,09
+29-1141.00,Registered Nurses,Pediatric RN (Pediatric Registered Nurse),Pediatric RN,"02,04"
+29-1141.00,Registered Nurses,Perianesthesia Nurse,,09
+29-1141.00,Registered Nurses,Perinatal Nurse,,09
+29-1141.00,Registered Nurses,Perioperative Nurse,,09
+29-1141.00,Registered Nurses,Physical Therapy Nurse (PT Nurse),PT Nurse,"04,07"
+29-1141.00,Registered Nurses,Post-Anesthesia Room Nurse,,"04,07"
+29-1141.00,Registered Nurses,Prenatal Nurse,,09
+29-1141.00,Registered Nurses,Private Duty Nurse,,08
+29-1141.00,Registered Nurses,Psychiatric RN (Psychiatric Registered Nurse),Psychiatric RN,02
+29-1141.00,Registered Nurses,Public Health Nurse (PHN),PHN,"02,03,04,07"
+29-1141.00,Registered Nurses,Public Health Staff Nurse,,"04,07"
+29-1141.00,Registered Nurses,Receptionist Nurse,,"04,07"
+29-1141.00,Registered Nurses,Recovery Room Nurse,,"04,07"
+29-1141.00,Registered Nurses,Registered Health Nurse,,"04,07"
+29-1141.00,Registered Nurses,Registered Nurse (RN),RN,"02,03,04,07,08,09,10"
+29-1141.00,Registered Nurses,Registered Private Duty Nurse,,"04,07"
+29-1141.00,Registered Nurses,Registered Public Health Nurse,,"04,07"
+29-1141.00,Registered Nurses,Relief Charge Nurse,,02
+29-1141.00,Registered Nurses,RN Case Manager (Registered Nurse Case Manager),RN Case Manager,"02,09"
+29-1141.00,Registered Nurses,RN Resident (Registered Nurse Resident),RN Resident,"03,08"
+29-1141.00,Registered Nurses,School Nurse,,"02,08"
+29-1141.00,Registered Nurses,Scrub Nurse,,"04,07"
+29-1141.00,Registered Nurses,Special Duty Nurse,,"04,07"
+29-1141.00,Registered Nurses,Staff Nurse,,02
+29-1141.00,Registered Nurses,Staff RN (Staff Registered Nurse),Staff RN,02
+29-1141.00,Registered Nurses,Surgical Nurse,,"04,07"
+29-1141.00,Registered Nurses,Surgical RN (Surgery Registered Nurse),Surgical RN,02
+29-1141.00,Registered Nurses,Surgical RN (Surgical Registered Nurse),Surgical RN,10
+29-1141.00,Registered Nurses,Telemetry Registered Nurse (Telemetry RN),Telemetry RN,10
+29-1141.00,Registered Nurses,Telemetry Travel RN (Telemetry Travel Registered Nurse),Telemetry Travel RN,10
+29-1141.00,Registered Nurses,Telephone Triage Nurse,,08
+29-1141.00,Registered Nurses,Transverse Abdominal Muscle Nurse (TRAM Nurse),TRAM Nurse,09
+29-1141.00,Registered Nurses,Trauma Nurse,,09
+29-1141.00,Registered Nurses,Travel RN (Travel Registered Nurse),Travel RN,10
+29-1141.00,Registered Nurses,Traveling Nurse,,09
+29-1141.00,Registered Nurses,Triage Nurse,,"02,09"
+29-1141.00,Registered Nurses,Triage RN (Triage Registered Nurse),Triage RN,04
+29-1141.00,Registered Nurses,Visiting Nurse,,"04,07"
+29-1141.00,Registered Nurses,Ward Nurse,,"04,07"
+29-1141.00,Registered Nurses,X-Ray Nurse,,"04,07"
+29-1141.01,Acute Care Nurses,Acute Care Nurse,,"02,08"
+29-1141.01,Acute Care Nurses,Admission Nurse,,10
+29-1141.01,Acute Care Nurses,Admission Nurse Coordinator,,10
+29-1141.01,Acute Care Nurses,Cardiac Interventional Care Nurse,,02
+29-1141.01,Acute Care Nurses,Cardiovascular ICU Nurse (Cardiovascular Intense Care Unit Nurse),Cardiovascular ICU Nurse,02
+29-1141.01,Acute Care Nurses,Cardiovascular Surgery Acute Care Nurse Practitioner (Cardiovascular Surgery ACNP),Cardiovascular Surgery ACNP,02
+29-1141.01,Acute Care Nurses,Care Transitions Manager,,10
+29-1141.01,Acute Care Nurses,Care Transitions Nurse,,10
+29-1141.01,Acute Care Nurses,Charge Nurse,,02
+29-1141.01,Acute Care Nurses,Chronic Condition Nurse,,10
+29-1141.01,Acute Care Nurses,DSU Nurse (Day Surgery Unit Nurse),DSU Nurse,02
+29-1141.01,Acute Care Nurses,ICU RN (Intensive Care Unit Registered Nurse),ICU RN,10
+29-1141.01,Acute Care Nurses,ICU Travel RN (Intensive Care Unit Travel Registered Nurse),ICU Travel RN,10
+29-1141.01,Acute Care Nurses,MSN (Medical Surgical Nurse),MSN,02
+29-1141.01,Acute Care Nurses,Nurse,,10
+29-1141.01,Acute Care Nurses,PACU RN (Post Anesthesia Care Unit Registered Nurse),PACU RN,10
+29-1141.01,Acute Care Nurses,PACU Travel RN (Post Anesthesia Care Unit Travel Registered Nurse),PACU Travel RN,10
+29-1141.01,Acute Care Nurses,PCU RN (Progressive Care Unit Registered Nurse),PCU RN,"02,10"
+29-1141.01,Acute Care Nurses,Pediatric Acute Care Unit Nurse,,08
+29-1141.01,Acute Care Nurses,Post-Op RN (Postoperative Registered Nurse),Post-Op RN,10
+29-1141.01,Acute Care Nurses,Pre-Op RN (Preoperative Registered Nurse),Pre-Op RN,10
+29-1141.01,Acute Care Nurses,Progressive Care RN (Progressive Care Registered Nurse),Progressive Care RN,10
+29-1141.01,Acute Care Nurses,Screening Unit RN (Screening Unit Registered Nurse),Screening Unit RN,10
+29-1141.01,Acute Care Nurses,Staff Nurse,,02
+29-1141.01,Acute Care Nurses,Step Down RN (Step Down Registered Nurse),Step Down RN,10
+29-1141.01,Acute Care Nurses,Telemetry RN (Telemetry Registered Nurse),Telemetry RN,10
+29-1141.01,Acute Care Nurses,Vascular Access Registered Nurse (Vascular Access RN),Vascular Access RN,02
+43-5011.00,Cargo and Freight Agents,Air Export Coordinator,,10
+43-5011.00,Cargo and Freight Agents,Air Export Specialist,,02
+43-5011.00,Cargo and Freight Agents,Air Freight Coordinator,,10
+43-5011.00,Cargo and Freight Agents,Cargo Agent,,"02,04,10"
+43-5011.00,Cargo and Freight Agents,Cargo Customer Service Agent (Cargo CS Agent),Cargo CS Agent,10
+43-5011.00,Cargo and Freight Agents,Cargo Router,,"04,07"
+43-5011.00,Cargo and Freight Agents,Cargo Warehouse Agent,,10
+43-5011.00,Cargo and Freight Agents,Container Coordinator,,"04,07"
+43-5011.00,Cargo and Freight Agents,Drop Shipment Clerk,,02
+43-5011.00,Cargo and Freight Agents,Export Compliance Specialist,,10
+43-5011.00,Cargo and Freight Agents,Export Coordinator,,10
+43-5011.00,Cargo and Freight Agents,Export Specialist,,10
+43-5011.00,Cargo and Freight Agents,Freight Agent,,"04,10"
+43-5011.00,Cargo and Freight Agents,Freight Booker,,"04,07"
+43-5011.00,Cargo and Freight Agents,Freight Broker,,"02,08,10"
+43-5011.00,Cargo and Freight Agents,Freight Broker Agent,,10
+43-5011.00,Cargo and Freight Agents,Freight Clerk,,10
+43-5011.00,Cargo and Freight Agents,Freight Coordinator,,10
+43-5011.00,Cargo and Freight Agents,Freight Forwarder,,10
+43-5011.00,Cargo and Freight Agents,Freight Receiver,,"04,07,10"
+43-5011.00,Cargo and Freight Agents,Freight Representative,,"04,07"
+43-5011.00,Cargo and Freight Agents,Freight Router,,"02,04,07"
+43-5011.00,Cargo and Freight Agents,Freight Shipping Agent,,04
+43-5011.00,Cargo and Freight Agents,Freight Specialist,,10
+43-5011.00,Cargo and Freight Agents,Import Coordinator,,10
+43-5011.00,Cargo and Freight Agents,Import Customs Clearing Agent,,08
+43-5011.00,Cargo and Freight Agents,Intermodal Dispatcher,,02
+43-5011.00,Cargo and Freight Agents,International Coordinator,,02
+43-5011.00,Cargo and Freight Agents,Load Planner,,"02,10"
+43-5011.00,Cargo and Freight Agents,Logistics Assistant,,10
+43-5011.00,Cargo and Freight Agents,Logistics Clerk,,09
+43-5011.00,Cargo and Freight Agents,Logistics Coordinator,,02
+43-5011.00,Cargo and Freight Agents,Logistics Service Representative,,02
+43-5011.00,Cargo and Freight Agents,Logistics Technician,,09
+43-5011.00,Cargo and Freight Agents,Ocean Export Coordinator,,10
+43-5011.00,Cargo and Freight Agents,Ocean Import Agent,,10
+43-5011.00,Cargo and Freight Agents,Ocean Import Coordinator,,10
+43-5011.00,Cargo and Freight Agents,Ocean Import Specialist,,10
+43-5011.00,Cargo and Freight Agents,Operations Clerk,,10
+43-5011.00,Cargo and Freight Agents,Receiver,,09
+43-5011.00,Cargo and Freight Agents,Route Agent,,"04,07"
+43-5011.00,Cargo and Freight Agents,Route Clerk,,"04,07"
+43-5011.00,Cargo and Freight Agents,Ship Broker,,02
+43-5011.00,Cargo and Freight Agents,Shipping Agent,,"04,07"
+43-5011.00,Cargo and Freight Agents,Shipping Coordinator,,09
+43-5011.00,Cargo and Freight Agents,Shipping Processor,,"04,07"
+43-5011.00,Cargo and Freight Agents,Shipping Specialist,,10
+43-5011.00,Cargo and Freight Agents,Traffic and Documentation Clerk,,02
+43-5011.00,Cargo and Freight Agents,Transportation Agent,,08
+43-5011.00,Cargo and Freight Agents,Transportation Broker,,"02,09,10"
+43-5011.00,Cargo and Freight Agents,Transportation Clerk,,08
+43-5011.01,Freight Forwarders,Air Cargo Agent,,"08,10"
+43-5011.01,Freight Forwarders,Air Export Agent,,02
+43-5011.01,Freight Forwarders,Air Export Clerk,,10
+43-5011.01,Freight Forwarders,Air Export Coordinator,,02
+43-5011.01,Freight Forwarders,Air Freight Forwarder,,"02,10"
+43-5011.01,Freight Forwarders,Cargo Agent,,10
+43-5011.01,Freight Forwarders,Domestic Freight Forwarder,,10
+43-5011.01,Freight Forwarders,Export Clerk,,10
+43-5011.01,Freight Forwarders,Export Coordinator,,02
+43-5011.01,Freight Forwarders,Export Freight Clerk,,08
+43-5011.01,Freight Forwarders,Export Freight Forwarder,,10
+43-5011.01,Freight Forwarders,Export Freight Manager,,10
+43-5011.01,Freight Forwarders,Export Freight Planner,,10
+43-5011.01,Freight Forwarders,Export Freight Specialist,,10
+43-5011.01,Freight Forwarders,Freight Analyst,,10
+43-5011.01,Freight Forwarders,Freight Flow Manager,,10
+43-5011.01,Freight Forwarders,Freight Forwarder,,"02,08,10"
+43-5011.01,Freight Forwarders,Freight Operations Supervisor,,10
+43-5011.01,Freight Forwarders,Freight Router,,08
+43-5011.01,Freight Forwarders,Freight Specialist,,10
+43-5011.01,Freight Forwarders,GSA Coordinator (General Services Administration Coordinator),GSA Coordinator,02
+43-5011.01,Freight Forwarders,Import Agent,,02
+43-5011.01,Freight Forwarders,Import Export Clerk,,08
+43-5011.01,Freight Forwarders,Import Freight Forwarder,,10
+43-5011.01,Freight Forwarders,International Freight Forwarder,,10
+43-5011.01,Freight Forwarders,Ocean Export Clerk,,10
+43-5011.01,Freight Forwarders,Ocean Export Specialist,,02
+43-5011.01,Freight Forwarders,Ocean Freight Customer Relations Specialist,,10
+43-5011.01,Freight Forwarders,Ocean Freight Forwarder,,08
+43-5011.01,Freight Forwarders,Ocean Freight Manager,,10
+43-5011.01,Freight Forwarders,Ocean Transportation Intermediary,,08
+43-5011.01,Freight Forwarders,Relocation Coordinator,,02
+43-5011.01,Freight Forwarders,Route Specialist,,02
+43-5011.01,Freight Forwarders,Transportation Clerk,,08
+43-5011.01,Freight Forwarders,Transportation Technician (Transportation Tech),Transportation Tech,08
+43-5011.01,Freight Forwarders,Truck Driver,,10
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Armored Truck Driver,,08
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Automotive Carrier Driver (Auto Carrier Driver),Auto Carrier Driver,"04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Automotive Crane Driver (Auto Crane Driver),Auto Crane Driver,"04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Automotive Haulaway Driver (Auto Haulaway Driver),Auto Haulaway Driver,"04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Automotive Hauler (Auto Hauler),Auto Hauler,"04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Automotive Transport Driver (Auto Transport Driver),Auto Transport Driver,"04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Basket Operator,,"04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Batch Mixing Truck Driver,,"04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Bull Driver,,"04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Car Ferrier,,"04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Car Pickup Driver,,"04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Car Pilot,,"04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Carrier Driver,,"04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,CDL Driver (Commercial Driver's License Driver),CDL Driver,"02,09,10"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,CDL Truck Driver (Commercial Driver's License Truck Driver),CDL Truck Driver,"02,09,10"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,CDL-A Flatbed Truck Driver (Commercial Driver's License Class A Flatbed Truck Driver),CDL-A Flatbed Truck Driver,10
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,CDL-A Truck Driver (Commercial Driver's License Class A Truck Driver),CDL-A Truck Driver,10
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,CDL-B Truck Driver (Commercial Driver's License Class B Truck Driver),CDL-B Truck Driver,10
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Cement Mixer Driver,,"04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Cement Truck Driver,,"02,04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,City Driver,,02
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Class A CDL Truck Driver (Class A Commercial Driver's License Truck Driver),Class A CDL Truck Driver,"02,10"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Class A Truck Driver,,"02,09"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Class B Driver,,09
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Coal Hauler,,"04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Commercial Trailer Truck Driver,,"04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Company CDL-A Truck Driver (Company Commercial Driver's License Class A Truck Driver),Company CDL-A Truck Driver,10
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Company Driver,,10
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Concrete Mixer Driver,,"02,04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Concrete Mixer Truck Driver,,"04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Concrete Truck Driver,,"04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Construction Driver,,08
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Contract Mail Carrier,,"04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Cream Gatherer,,"04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Cream Hauler,,"04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Cross Country Truck Driver,,"04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Cryogenic Transport Driver,,08
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Dairy Truck Driver,,"04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Dedicated CDL-A Truck Driver (Dedicated Commercial Driver's License Class A Truck Driver),Dedicated CDL-A Truck Driver,10
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Dedicated Driver,,10
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Dedicated Truck Driver,,10
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Delivery Truck Driver,,"02,04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Diesel Truck Driver,,"04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Drayage Truck Driver (Dray Truck Driver),Dray Truck Driver,"04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Drip Pumper,,"04,07,08"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Driver,,"02,04,07,08,09,10"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Dump Truck Driver,,"02,04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Dumpster Driver,,"04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Dumpster Operator,,"04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Explosives Truck Driver,,08
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Farm Truck Driver,,"04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Feed Hauler,,02
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Feeder Driver,,02
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Flatbed Driver,,10
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Flatbed Truck Driver,,02
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Fuel Oil Truck Driver,,"04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Fuel Truck Driver,,"04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Furniture Mover Driver,,"04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Garbage Collector Driver,,08
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Garbage Truck Driver,,"02,04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Gas Truck Driver,,"04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Goat Driver,,"04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Gravel Hauler,,"04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Gravel Truck Driver,,"04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Hauler,,"04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Heavy Truck Driver,,"02,08"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Highway Truck Driver,,"04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Hook Up Driver,,"04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Jockey,,"04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Jumper,,"04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Line Driver,,"04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Line Haul Driver,,"02,04"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Livestock Trucker,,"04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Local CDL-A Truck Driver (Local Commercial Driver's License Class A Truck Driver),Local CDL-A Truck Driver,10
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Log Truck Driver,,"02,08"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Log Truck Tractor Trailer Driver,,04
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Logging Flatbed Truck Driver,,04
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Logging Truck Driver,,04
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Long Haul Truck Driver,,"02,09"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Maintenance Truck Driver,,"04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Mechanic Driver,,"04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Milk Collector,,"04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Milk Driver,,08
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Milk Hauler,,"04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Milk Pickup Driver,,"04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Milk Pickup Truck Driver,,"04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Milk Truck Driver,,"04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Mixer Driver,,"02,08"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Moto Mix Operator,,"04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Moving Van Driver,,"04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Oil Deliverer,,"04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Oil Transport Driver,,"04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Oil Truck Driver,,"04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,OTR CDL-A Truck Driver (Over the Road Commercial Driver's License Class A Truck Driver),OTR CDL-A Truck Driver,10
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,OTR Truck Driver (Over the Road Truck Driver),OTR Truck Driver,"02,09"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Over the Road Driver (OTR Driver),OTR Driver,"02,04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Pickup and Delivery Driver (P and D Driver),P and D Driver,02
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Pickup Driver,,"04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Powder Truck Driver,,"04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Production Truck Driver,,02
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Ready Mix Truck Driver,,"02,04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Regional CDL-A Truck Driver (Regional Commercial Driver's License Class A Truck Driver),Regional CDL-A Truck Driver,10
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Regional Driver,,10
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Road Driver,,"02,10"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Roll Off Driver,,02
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Rubbish Truck Driver,,"02,04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Sand Hauler,,"04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Sanitation Truck Driver,,09
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Self-Loading Flatbed Truck Driver,,04
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Semi Driver,,02
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Semi Truck Driver,,"02,04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Semi-Truck Driver,,04
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Sprinkler Driver,,"04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Sprinkling Truck Driver,,"04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Star Route Mail Driver,,"04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Store Driver,,10
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Street Flusher Driver,,"04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Street Sprinkler,,"04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Tank Driver,,"04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Tank Truck Driver,,"03,04,07,08"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Tank Truck Operator,,"04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Tank Wagon Driver,,"04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Tank Wagon Operator,,"04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Tanker Driver,,"02,04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Tar Distributor Operator,,"04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Team Driver,,10
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Team Truck Driver,,10
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Tow Car Driver,,"04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Tow Truck Driver,,09
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Tow Truck Operator,,"04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Tractor Trailer Driver,,"02,04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Tractor Trailer Moving Van Driver,,08
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Tractor Trailer Operator,,02
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Tractor Trailer Truck Driver,,"02,04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Trailer Driver,,"04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Trailer Truck Driver,,"04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Transit Mix Operator,,"04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Transit Mixer Driver,,"04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Transit Mixer Operator,,"04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Transport Driver,,"02,04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Transport Truck Driver,,"04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Transportation Equipment Operator,,02
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Trash Collector Truck Driver,,"04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Trash Hauler,,"04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Truck Chauffeur,,"04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Truck Driver,,"02,04,07,10"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Truck Driver Teamster,,07
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Truck Hop,,"04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Truck Hopper,,"04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Truck Jumper,,"04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Truck Switcher,,"04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Trucker,,"02,04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Van Driver,,08
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Waste Collection Driver,,"04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Water Truck Driver,,"04,07,08"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Wrecker Driver,,"04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Wrecker Operator,,"04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Wrecking Car Driver,,"04,07"
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Yard Spotter,,"04,07"
+53-3033.00,Light Truck Drivers,Bulk Delivery Driver,,02
+53-3033.00,Light Truck Drivers,Car Escort,,"04,07"
+53-3033.00,Light Truck Drivers,Commercial Driver,,10
+53-3033.00,Light Truck Drivers,Deliverer,,04
+53-3033.00,Light Truck Drivers,Delivery Driver,,"02,04,07,10"
+53-3033.00,Light Truck Drivers,Delivery Person,,"02,09"
+53-3033.00,Light Truck Drivers,Delivery Truck Driver,,10
+53-3033.00,Light Truck Drivers,Directories Distributor,,"04,07"
+53-3033.00,Light Truck Drivers,Directory Carrier,,"04,07"
+53-3033.00,Light Truck Drivers,Distributor Operator,,"04,07"
+53-3033.00,Light Truck Drivers,Driver,,"02,08,09,10"
+53-3033.00,Light Truck Drivers,DSP Driver (Delivery Service Partner Driver),DSP Driver,10
+53-3033.00,Light Truck Drivers,Errand Runner,,04
+53-3033.00,Light Truck Drivers,Escort Vehicle Driver,,"04,07"
+53-3033.00,Light Truck Drivers,Explosives Truck Driver,,"04,07"
+53-3033.00,Light Truck Drivers,Food Service Driver,,"04,07"
+53-3033.00,Light Truck Drivers,Grocery Light Truck Driver,,04
+53-3033.00,Light Truck Drivers,Independent Driver,,10
+53-3033.00,Light Truck Drivers,Light Truck Driver,,02
+53-3033.00,Light Truck Drivers,Local Driver,,10
+53-3033.00,Light Truck Drivers,Local Truck Driver,,09
+53-3033.00,Light Truck Drivers,Mail Messenger Contractor,,"04,07"
+53-3033.00,Light Truck Drivers,Order Worker,,04
+53-3033.00,Light Truck Drivers,Package Car Driver,,02
+53-3033.00,Light Truck Drivers,Package Delivery Driver,,"02,10"
+53-3033.00,Light Truck Drivers,Parcel Post Truck Driver,,"04,07"
+53-3033.00,Light Truck Drivers,Parcel Truck Driver,,04
+53-3033.00,Light Truck Drivers,Parts Driver,,"09,10"
+53-3033.00,Light Truck Drivers,Parts Runner,,"04,07"
+53-3033.00,Light Truck Drivers,Pharmacy Delivery Driver,,04
+53-3033.00,Light Truck Drivers,Pick Up Driver,,"04,07"
+53-3033.00,Light Truck Drivers,Pick Up Truck Driver,,"04,07"
+53-3033.00,Light Truck Drivers,Residential Driver,,10
+53-3033.00,Light Truck Drivers,Route Deliverer,,"04,07"
+53-3033.00,Light Truck Drivers,Route Delivery Service Driver,,04
+53-3033.00,Light Truck Drivers,Route Driver,,"02,04,07,10"
+53-3033.00,Light Truck Drivers,Route Rider,,"04,07"
+53-3033.00,Light Truck Drivers,Routeman,,"04,07"
+53-3033.00,Light Truck Drivers,Seasonal Personal Vehicle Package Driver,,10
+53-3033.00,Light Truck Drivers,Service Car Driver,,"04,07"
+53-3033.00,Light Truck Drivers,Service Provider,,02
+53-3033.00,Light Truck Drivers,Servicer,,"04,07"
+53-3033.00,Light Truck Drivers,Special Delivery Worker,,04
+53-3033.00,Light Truck Drivers,Store Driver,,10
+53-3033.00,Light Truck Drivers,Telephone Directory Distributor Driver,,08
+53-3033.00,Light Truck Drivers,Transportation Driver,,10
+53-3033.00,Light Truck Drivers,Truck Driver,,02
+53-3033.00,Light Truck Drivers,Van Driver,,"02,04,07"
+53-3033.00,Light Truck Drivers,Wagon Person,,"04,07"
+53-3033.00,Light Truck Drivers,Warehouse Driver,,02
