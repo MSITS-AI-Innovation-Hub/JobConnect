@@ -1,0 +1,304 @@
+{
+  "matches": [
+    {
+      "job": {
+        "id": "fixture:MS-RN-006",
+        "title": "Registered Nurse - Medical Surgical",
+        "company": "Pine Belt Example Hospital",
+        "location": "Hattiesburg, MS",
+        "description": "Provide direct patient care on a 32-bed medical-surgical unit. Assess patients, administer medications, coordinate care plans with physicians, and educate patients and families before discharge.",
+        "requirements": "Required: Active Mississippi RN license, BLS certification, and an ADN or BSN. Preferred: One year of acute care experience and experience with electronic health records.",
+        "apply_url": "https://jobs.example.org/synthetic/MS-RN-006",
+        "posted_at": "2026-11-05T09:00:00Z",
+        "source": "fixture",
+        "soc_code": "29-1141.00",
+        "employment_type": "full-time",
+        "remote_type": "on-site",
+        "status": "active",
+        "last_seen_at": "2026-11-14T05:41:04.198137Z",
+        "is_synthetic": true
+      },
+      "score": 0.982,
+      "semantic_similarity": 0.963,
+      "skill_match": 1.0,
+      "requirements_match": 1.0,
+      "occupation_fit": 1.0,
+      "matched_skills": [
+        "BLS",
+        "Electronic health records",
+        "Patient care"
+      ],
+      "missing_skills": [],
+      "missing_preferred_skills": [],
+      "requirement_checks": [
+        {
+          "kind": "degree",
+          "name": "associate degree",
+          "status": "met",
+          "detail": "Asks for an associate degree; the resume lists an associate degree.",
+          "score": 1.0
+        },
+        {
+          "kind": "credential",
+          "name": "RN license",
+          "status": "met",
+          "detail": "Requires an RN license; the resume lists it under certifications.",
+          "score": 1.0
+        },
+        {
+          "kind": "credential",
+          "name": "BLS certification",
+          "status": "met",
+          "detail": "Requires a BLS certification; the resume lists it under certifications.",
+          "score": 1.0
+        }
+      ],
+      "missing_requirements": [],
+      "explanation": "This job asks for BLS, which is in your resume. It also mentions Electronic health records and Patient care, which are in your resume. Asks for an associate degree; the resume lists an associate degree. Requires an RN license; the resume lists it under certifications. Requires a BLS certification; the resume lists it under certifications. It fits one of your matched occupations, Registered Nurses. The job description is closely related to your resume."
+    },
+    {
+      "job": {
+        "id": "fixture:MS-LPN-007",
+        "title": "Licensed Practical Nurse",
+        "company": "Gulf Coast Example Clinic",
+        "location": "Biloxi, MS",
+        "description": "Support a busy family practice clinic by taking vital signs, giving injections, updating patient charts, and assisting providers with exams and procedures.",
+        "requirements": "Required: Active Mississippi LPN license and BLS certification. Preferred: Clinic or outpatient experience and strong communication skills.",
+        "apply_url": "https://jobs.example.org/synthetic/MS-LPN-007",
+        "posted_at": "2026-11-02T13:00:00Z",
+        "source": "fixture",
+        "soc_code": "29-2061.00",
+        "employment_type": "full-time",
+        "remote_type": "on-site",
+        "status": "active",
+        "last_seen_at": "2026-11-14T05:41:04.198137Z",
+        "is_synthetic": true
+      },
+      "score": 0.831,
+      "semantic_similarity": 0.861,
+      "skill_match": 1.0,
+      "requirements_match": 0.5,
+      "occupation_fit": 0.0,
+      "matched_skills": [
+        "BLS",
+        "Vital signs"
+      ],
+      "missing_skills": [],
+      "missing_preferred_skills": [],
+      "requirement_checks": [
+        {
+          "kind": "credential",
+          "name": "LPN license",
+          "status": "not_found",
+          "detail": "Requires an LPN license; it was not found in the resume's certifications.",
+          "score": 0.0
+        },
+        {
+          "kind": "credential",
+          "name": "BLS certification",
+          "status": "met",
+          "detail": "Requires a BLS certification; the resume lists it under certifications.",
+          "score": 1.0
+        }
+      ],
+      "missing_requirements": [
+        "LPN license (not found in resume)"
+      ],
+      "explanation": "This job asks for BLS, which is in your resume. It also mentions Vital signs, which is in your resume. Requires an LPN license; it was not found in the resume's certifications. Requires a BLS certification; the resume lists it under certifications. The job description is closely related to your resume."
+    },
+    {
+      "job": {
+        "id": "fixture:MS-CSR-016",
+        "title": "Customer Service Representative",
+        "company": "Magnolia Example Insurance",
+        "location": "Jackson, MS",
+        "description": "Answer customer calls and chats about policies, billing, and claims. Resolve issues on first contact when possible and document every interaction in the customer system.",
+        "requirements": "Required: High school diploma, reliable home internet, and strong communication skills. Preferred: Call center or insurance experience.",
+        "apply_url": "https://jobs.example.org/synthetic/MS-CSR-016",
+        "posted_at": "2026-11-06T14:00:00Z",
+        "source": "fixture",
+        "soc_code": "43-4051.00",
+        "employment_type": "full-time",
+        "remote_type": "remote",
+        "status": "active",
+        "last_seen_at": "2026-11-14T05:41:04.198137Z",
+        "is_synthetic": true
+      },
+      "score": 0.545,
+      "semantic_similarity": 0.363,
+      "skill_match": null,
+      "requirements_match": 1.0,
+      "occupation_fit": 0.0,
+      "matched_skills": [],
+      "missing_skills": [],
+      "missing_preferred_skills": [],
+      "requirement_checks": [
+        {
+          "kind": "degree",
+          "name": "high school diploma",
+          "status": "met",
+          "detail": "Asks for a high school diploma; the resume lists an associate degree.",
+          "score": 1.0
+        }
+      ],
+      "missing_requirements": [],
+      "explanation": "Asks for a high school diploma; the resume lists an associate degree."
+    },
+    {
+      "job": {
+        "id": "fixture:MS-PHT-024",
+        "title": "Pharmacy Technician",
+        "company": "Example Community Pharmacy",
+        "location": "Oxford, MS",
+        "description": "Fill prescriptions under pharmacist supervision, manage inventory, process insurance claims, and assist customers at the counter.",
+        "requirements": "Required: Registration with the Mississippi Board of Pharmacy. Preferred: PTCB certification and retail pharmacy experience.",
+        "apply_url": "https://jobs.example.org/synthetic/MS-PHT-024",
+        "posted_at": "2026-11-04T09:00:00Z",
+        "source": "fixture",
+        "soc_code": "29-2052.00",
+        "employment_type": "full-time",
+        "remote_type": "on-site",
+        "status": "active",
+        "last_seen_at": "2026-11-14T05:41:04.198137Z",
+        "is_synthetic": true
+      },
+      "score": 0.44,
+      "semantic_similarity": 0.616,
+      "skill_match": null,
+      "requirements_match": 0.0,
+      "occupation_fit": 0.0,
+      "matched_skills": [],
+      "missing_skills": [],
+      "missing_preferred_skills": [],
+      "requirement_checks": [
+        {
+          "kind": "credential",
+          "name": "Pharmacy technician registration",
+          "status": "not_found",
+          "detail": "Requires a Pharmacy technician registration; it was not found in the resume's certifications.",
+          "score": 0.0
+        }
+      ],
+      "missing_requirements": [
+        "Pharmacy technician registration (not found in resume)"
+      ],
+      "explanation": "Requires a Pharmacy technician registration; it was not found in the resume's certifications. The job description is closely related to your resume."
+    },
+    {
+      "job": {
+        "id": "fixture:MS-AUTO-022",
+        "title": "Automotive Service Technician",
+        "company": "Laurel Example Auto Care",
+        "location": "Laurel, MS",
+        "description": "Perform maintenance, diagnostics, and repairs on cars and light trucks, including brakes, suspension, and engine performance.",
+        "requirements": "Required: Own basic hand tools and one year of shop experience. Preferred: ASE certification.",
+        "apply_url": "https://jobs.example.org/synthetic/MS-AUTO-022",
+        "posted_at": "2026-10-31T08:00:00Z",
+        "source": "fixture",
+        "soc_code": "49-3023.00",
+        "employment_type": "full-time",
+        "remote_type": "on-site",
+        "status": "active",
+        "last_seen_at": "2026-11-14T05:41:04.198137Z",
+        "is_synthetic": true
+      },
+      "score": 0.415,
+      "semantic_similarity": 0.431,
+      "skill_match": 0.0,
+      "requirements_match": 1.0,
+      "occupation_fit": 0.0,
+      "matched_skills": [],
+      "missing_skills": [
+        "Hand tools"
+      ],
+      "missing_preferred_skills": [
+        "ASE"
+      ],
+      "requirement_checks": [
+        {
+          "kind": "experience",
+          "name": "1 year of experience",
+          "status": "met",
+          "detail": "Asks for 1 year of experience; the resume shows about 5.2 years.",
+          "score": 1.0
+        }
+      ],
+      "missing_requirements": [
+        "Hand tools (skill not found in resume)"
+      ],
+      "explanation": "Hand tools is required but was not found in your resume. ASE is preferred but was not found in your resume. Asks for 1 year of experience; the resume shows about 5.2 years."
+    }
+  ],
+  "total_jobs_searched": 35,
+  "processing_time_ms": 2910.7,
+  "notice": "Recommendations are advisory. They are based only on what was found in the resume and the job posting, and are not a guarantee of hiring or eligibility. Please confirm details on the original posting.",
+  "warnings": [],
+  "ranker_version": "heuristic-v1",
+  "embedding_model": "amazon.nova-2-multimodal-embeddings-v1:0/1024",
+  "profile": {
+    "skills": [
+      "ACLS",
+      "BLS",
+      "Customer service",
+      "Electronic health records",
+      "Medication administration",
+      "Microsoft Office",
+      "Patient care",
+      "Patient education",
+      "Vital signs",
+      "Wound care"
+    ],
+    "education": [
+      {
+        "degree": "Associate of Science",
+        "field": "Nursing",
+        "institution": null,
+        "year": null
+      }
+    ],
+    "experience": [
+      {
+        "title": "Registered Nurse",
+        "company": "Magnolia Example Medical Center",
+        "years": 4.4,
+        "description": null
+      },
+      {
+        "title": "Patient Care Technician",
+        "company": "Southern Example Hospital",
+        "years": 0.8,
+        "description": null
+      }
+    ],
+    "certifications": [
+      "Registered Nurse (RN), Mississippi Board of Nursing",
+      "BLS",
+      "ACLS, American Heart Association"
+    ],
+    "location": "Hattiesburg, Mississippi",
+    "warnings": []
+  },
+  "occupations": [
+    {
+      "code": "29-1141.00",
+      "title": "Registered Nurses",
+      "score": 1.0
+    },
+    {
+      "code": "29-2099.00",
+      "title": "Health Technologists and Technicians, All Other",
+      "score": 0.742
+    },
+    {
+      "code": "29-1161.00",
+      "title": "Nurse Midwives",
+      "score": 0.704
+    },
+    {
+      "code": "29-1171.00",
+      "title": "Nurse Practitioners",
+      "score": 0.655
+    }
+  ],
+  "data_as_of": "2026-11-14T05:41:04.234627Z"
+}

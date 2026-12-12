@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" width="1200" height="760" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#3b4a5a"/>
+    </marker>
+    <style>
+      .box { fill: #ffffff; stroke: #3b4a5a; stroke-width: 1.5; rx: 10; }
+      .aws { fill: #fff7ec; stroke: #d98a1f; stroke-width: 1.5; }
+      .ai { fill: #eef4ff; stroke: #3a66c4; stroke-width: 1.5; }
+      .ext { fill: #f1f5f1; stroke: #4c7a4c; stroke-width: 1.5; }
+      .title { font-size: 17px; font-weight: 700; fill: #1d2733; }
+      .text { font-size: 13.5px; fill: #3b4a5a; }
+      .label { font-size: 12.5px; fill: #3b4a5a; }
+      .zone { fill: none; stroke: #d98a1f; stroke-width: 1.5; stroke-dasharray: 7 5; }
+      .zonetitle { font-size: 14px; font-weight: 700; fill: #b46d0f; }
+      .line { stroke: #3b4a5a; stroke-width: 1.6; fill: none; marker-end: url(#arrow); }
+    </style>
+  </defs>
+
+  <rect width="1200" height="760" fill="#fafbfc"/>
+  <text x="40" y="44" font-size="24" font-weight="700" fill="#1d2733">JobConnect architecture (PoC, AWS us-east-1)</text>
+  <text x="40" y="70" class="text">A job seeker uploads a resume; the API reads it, ranks open Mississippi jobs, and explains each match.</text>
+
+  <!-- Job seeker -->
+  <rect x="40" y="120" width="200" height="86" rx="10" class="ext"/>
+  <text x="140" y="155" text-anchor="middle" class="title">Job seeker</text>
+  <text x="140" y="178" text-anchor="middle" class="text">Web browser or phone</text>
+
+  <!-- AWS zone -->
+  <rect x="290" y="96" width="880" height="530" rx="14" class="zone"/>
+  <text x="310" y="122" class="zonetitle">AWS account (sandbox)</text>
+
+  <!-- Amplify -->
+  <rect x="320" y="140" width="230" height="96" rx="10" class="aws"/>
+  <text x="435" y="170" text-anchor="middle" class="title">Website</text>
+  <text x="435" y="193" text-anchor="middle" class="text">AWS Amplify Hosting</text>
+  <text x="435" y="213" text-anchor="middle" class="text">HTML, CSS, JavaScript</text>
+
+  <!-- API -->
+  <rect x="320" y="290" width="230" height="140" rx="10" class="aws"/>
+  <text x="435" y="320" text-anchor="middle" class="title">JobConnect API</text>
+  <text x="435" y="343" text-anchor="middle" class="text">Python, FastAPI (Docker)</text>
+  <text x="435" y="363" text-anchor="middle" class="text">ECS Fargate, load balancer</text>
+  <text x="435" y="388" text-anchor="middle" class="label">read resume, map occupations,</text>
+  <text x="435" y="406" text-anchor="middle" class="label">filter, rank, explain</text>
+
+  <!-- Bedrock -->
+  <rect x="640" y="140" width="250" height="145" rx="10" class="ai"/>
+  <text x="765" y="170" text-anchor="middle" class="title">Amazon Bedrock</text>
+  <text x="765" y="195" text-anchor="middle" class="text">Claude Sonnet 4.5: reads resumes</text>
+  <text x="765" y="215" text-anchor="middle" class="text">and scanned pages</text>
+  <text x="765" y="240" text-anchor="middle" class="text">Amazon Nova: text embeddings</text>
+  <text x="765" y="268" text-anchor="middle" class="label">(email and phone removed first)</text>
+
+  <!-- RDS -->
+  <rect x="640" y="300" width="250" height="96" rx="10" class="aws"/>
+  <text x="765" y="330" text-anchor="middle" class="title">PostgreSQL (RDS)</text>
+  <text x="765" y="353" text-anchor="middle" class="text">Jobs and job vectors,</text>
+  <text x="765" y="373" text-anchor="middle" class="text">accounts, saved jobs</text>
+
+  <!-- S3 -->
+  <rect x="640" y="430" width="250" height="96" rx="10" class="aws"/>
+  <text x="765" y="460" text-anchor="middle" class="title">Amazon S3</text>
+  <text x="765" y="483" text-anchor="middle" class="text">Saved resume files (opt-in),</text>
+  <text x="765" y="503" text-anchor="middle" class="text">collected job file</text>
+
+  <!-- Refresh task -->
+  <rect x="320" y="480" width="230" height="120" rx="10" class="aws"/>
+  <text x="435" y="510" text-anchor="middle" class="title">Daily job refresh</text>
+  <text x="435" y="533" text-anchor="middle" class="text">EventBridge Scheduler,</text>
+  <text x="435" y="553" text-anchor="middle" class="text">3 AM; Fargate task</text>
+  <text x="435" y="578" text-anchor="middle" class="label">collect, load, embed new jobs</text>
+
+  <!-- Support services -->
+  <rect x="930" y="140" width="210" height="190" rx="10" class="box"/>
+  <text x="1035" y="170" text-anchor="middle" class="title">Supporting services</text>
+  <text x="1035" y="198" text-anchor="middle" class="text">ECR (container images)</text>
+  <text x="1035" y="222" text-anchor="middle" class="text">IAM (least-privilege roles)</text>
+  <text x="1035" y="246" text-anchor="middle" class="text">SSM Parameter Store</text>
+  <text x="1035" y="270" text-anchor="middle" class="text">CloudWatch Logs</text>
+  <text x="1035" y="294" text-anchor="middle" class="text">VPC, AWS Budgets</text>
+
+  <!-- External sources -->
+  <rect x="40" y="480" width="200" height="120" rx="10" class="ext"/>
+  <text x="140" y="510" text-anchor="middle" class="title">MDES WINGS</text>
+  <text x="140" y="533" text-anchor="middle" class="text">Public job search</text>
+  <text x="140" y="553" text-anchor="middle" class="text">(used with MDES</text>
+  <text x="140" y="573" text-anchor="middle" class="text">approval)</text>
+
+  <rect x="40" y="290" width="200" height="120" rx="10" class="ext"/>
+  <text x="140" y="320" text-anchor="middle" class="title">Google Sign-In</text>
+  <text x="140" y="343" text-anchor="middle" class="text">Optional accounts</text>
+  <text x="140" y="363" text-anchor="middle" class="text">(ID token checked</text>
+  <text x="140" y="383" text-anchor="middle" class="text">by the API)</text>
+
+  <rect x="930" y="430" width="210" height="96" rx="10" class="ext"/>
+  <text x="1035" y="460" text-anchor="middle" class="title">O*NET catalog</text>
+  <text x="1035" y="483" text-anchor="middle" class="text">U.S. DOL occupations,</text>
+  <text x="1035" y="503" text-anchor="middle" class="text">built into the image</text>
+
+  <!-- Arrows -->
+  <path class="line" d="M240,163 L318,180"/>
+  <text x="250" y="150" class="label">opens site</text>
+  <path class="line" d="M240,190 C 280,240 290,320 318,340"/>
+  <text x="246" y="262" class="label">resume (HTTPS)</text>
+  <path class="line" d="M435,238 L435,288"/>
+  <text x="442" y="268" class="label">JSON API calls</text>
+  <path class="line" d="M552,320 L638,230"/>
+  <path class="line" d="M552,350 L638,350"/>
+  <path class="line" d="M552,400 L638,460"/>
+  <path class="line" d="M240,350 L318,360"/>
+  <path class="line" d="M240,540 L318,540"/>
+  <text x="246" y="530" class="label">new postings</text>
+  <path class="line" d="M552,520 L638,380"/>
+  <path class="line" d="M552,560 L638,490"/>
+  <path class="line" d="M552,500 C 600,440 605,300 638,275"/>
+
+  <!-- Legend -->
+  <rect x="40" y="660" width="18" height="14" class="aws"/><text x="66" y="672" class="label">AWS service</text>
+  <rect x="180" y="660" width="18" height="14" class="ai"/><text x="206" y="672" class="label">AI models (Bedrock)</text>
+  <rect x="360" y="660" width="18" height="14" class="ext"/><text x="386" y="672" class="label">Outside AWS</text>
+  <text x="40" y="710" class="label">Without sign-in, resumes are processed in memory and not stored. Local development runs without AWS:</text>
+  <text x="40" y="730" class="label">SQLite, a local embedding model, the rule-based resume reader, and synthetic sample jobs.</text>
+</svg>
